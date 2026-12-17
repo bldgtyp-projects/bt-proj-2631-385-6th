@@ -14,27 +14,34 @@ at 36°F (2.2°C) SET and limits the total time spent below 54°F (12.2°C) SET.
 
 <div class="btwr-callout">
   <strong>Key Result:</strong>
-  <span>The house passes in winter with no heating. Every zone stays above both SET limits for the full week, though the bulkhead ends only just above 54°F (12.2°C).</span>
+  <span>The house passes in winter with no heating. The bulkhead gets colder than the rest and would not meet the limit on its own.</span>
 </div>
 
 #### Winter results
 
-| Zone | Lowest SET | Lowest air temperature | °F-hours of SET below 54°F (12.2°C) | REVIVE |
-| --- | ---: | ---: | ---: | --- |
-| Cellar | 56°F (13.6°C) | 49°F (9.3°C) | 0 | Passes |
-| First floor | 56°F (13.1°C) | 47°F (8.6°C) | 0 | Passes |
-| Second floor | 55°F (13.0°C) | 47°F (8.4°C) | 0 | Passes |
-| Third floor | 55°F (12.8°C) | 46°F (8.1°C) | 0 | Passes |
-| Bulkhead | 54°F (12.3°C) | 45°F (7.4°C) | 0 | Passes |
+| Whole house | Result | REVIVE limit | REVIVE |
+| --- | ---: | ---: | --- |
+| Lowest SET | 55°F (12.6°C) | Not below 36°F (2.2°C) | Passes |
+| °F-hours of SET below 54°F (12.2°C) | 0 | 216 | Passes |
 
-Outdoor air falls to about 2°F (−16°C). The house cools slowly from about 68°F (20°C) and never approaches the 36°F (2.2°C) life-safety line. Indoor humidity drops to between about 12% and 37%.
+#### Floor by floor
+
+| Zone | Lowest SET | Lowest air temperature | °F-hours of SET below 54°F (12.2°C) |
+| --- | ---: | ---: | ---: |
+| Cellar | 59°F (14.9°C) | 51°F (10.6°C) | 0 |
+| First floor | 55°F (12.7°C) | 47°F (8.4°C) | 0 |
+| Second floor | 53°F (11.6°C) | 45°F (7.0°C) | 4 |
+| Third floor | 50°F (9.8°C) | 41°F (4.8°C) | 85 |
+| Bulkhead | 46°F (7.6°C) | 36°F (2.5°C) | 219 |
+
+Outdoor air falls to about 2°F (−16°C). The house cools from about 68°F (20°C), fastest at the top, and no zone reaches the 36°F (2.2°C) SET life-safety line. Indoor humidity drops to between about 11% and 44%.
 
 #### Improving performance
 
-- No design changes are needed for winter resilience.
+- No design changes are needed to pass.
+- The bulkhead is the coldest spot (219 °F-hours of SET below 54°F on its own), so take care with its insulation, glazing and air-barrier details.
 - Keep the insulation levels, windows and 1.0 ACH50 airtightness target of the recommended design; these results depend on them.
 - Include the ERV on the backup power supply so fresh air continues through an outage.
-- The bulkhead is the coldest zone, so take care with its insulation and air-barrier details.
 
 <PrintableEmbed id="winter-plot-1" title="Winter: Standard Effective Temperature" printSrc="/assets/resilience/winter-1.svg" width={1200} height={650}>
   <div class="btwr-plotly-embed" role="group" aria-label="Winter Standard Effective Temperature" set:html={plot1} />

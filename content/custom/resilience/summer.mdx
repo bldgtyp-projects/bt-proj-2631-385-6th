@@ -13,22 +13,31 @@ temperature. The aim is to keep every zone below the Danger band for the whole o
 
 <div class="btwr-callout btwr-callout--critical">
   <strong>Key Result:</strong>
-  <span>The house does not pass the summer test. Every floor reaches dangerous heat during the outage.</span>
+  <span>The house does not pass the summer test. It reaches dangerous heat for 37 hours of the week, and the upper floors are hotter still.</span>
 </div>
 
 #### Summer results
 
-| Zone | Hours in Danger band (of 168) | Peak Heat Index | Peak air temperature | Deadly days | REVIVE |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Cellar | 51 | 116°F (46.4°C) | 90°F (32.2°C) | 4 | Fails |
-| First floor | 53 | 116°F (46.7°C) | 91°F (32.6°C) | 4 | Fails |
-| Second floor | 53 | 116°F (46.7°C) | 91°F (32.7°C) | 4 | Fails |
-| Third floor | 53 | 116°F (46.8°C) | 91°F (32.8°C) | 4 | Fails |
-| Bulkhead | 54 | 117°F (47.4°C) | 92°F (33.3°C) | 4 | Fails |
+| Whole house | Result | REVIVE limit | REVIVE |
+| --- | ---: | ---: | --- |
+| Hours in Danger band (of 168) | 37 | 0 | Fails |
+| Deadly days | 4 | 0 | Fails |
 
-- **Every floor spends more than two days of the week in the Danger band**, and on four of the seven days crosses the "deadly day" line.
-- **No floor is a safe place to retreat to.** All five zones behave much alike, including the cellar.
-- **Humidity drives much of the risk.** Air temperature peaks near 92°F (33°C), but relative humidity climbs to nearly 100%, which pushes Heat Index far above the air temperature.
+The whole-house Heat Index peaks at 112°F (44.2°C), with air at 91°F (32.8°C).
+
+#### Floor by floor
+
+| Zone | Hours in Danger band (of 168) | Peak Heat Index | Peak air temperature | Deadly days |
+| --- | ---: | ---: | ---: | ---: |
+| Cellar | 0 | 100°F (37.6°C) | 85°F (29.2°C) | 3 |
+| First floor | 38 | 112°F (44.6°C) | 91°F (32.7°C) | 4 |
+| Second floor | 53 | 116°F (46.6°C) | 93°F (34.0°C) | 4 |
+| Third floor | 65 | 121°F (49.2°C) | 96°F (35.7°C) | 4 |
+| Bulkhead | 86 | 134°F (56.6°C) | 105°F (40.3°C) | 5 |
+
+- **The upper floors are the most dangerous.** The third floor spends 65 hours, well over a third of the week, in the Danger band.
+- **The cellar is the best place to retreat to, but it is still not safe.** It stays out of the Danger band, yet crosses the "deadly day" line on three days.
+- **Humidity drives much of the risk.** Below the bulkhead, air temperature peaks near 96°F (36°C), but relative humidity reaches 90% or more, which pushes Heat Index far above the air temperature.
 
 #### Why the summer test is so hard to pass
 
@@ -38,15 +47,15 @@ Meeting the REVIVE summer requirements with no power is very difficult here, mai
 - **Humidity matters as much as temperature.** At 90°F (32°C), the Heat Index is about 95°F (35°C) at 50% relative humidity, but about 122°F (50°C) at 90%.
 - **Moisture builds up indoors.** People add moisture by breathing and sweating. Without cooling or dehumidification nothing removes it, and with little air moving through the house, indoor air can become more humid than outdoors.
 - **Night ventilation gives limited relief.** REVIVE allows windows to open only at night, and only when it is at least 2.7°F (1.5°C) cooler outside. On the hottest nights this rarely happens, and the outdoor air that does come in is itself warm and humid.
-- **Sun through the windows adds the most heat.** Shade helps considerably, but exterior blinds did not produce a pass in our earlier tests, and they are not considered feasible here.
+- **Sun through the windows adds the most heat.** Shade helps considerably, but exterior blinds did not produce a pass in our earlier tests, even on all windows, and here they are feasible only at the bulkhead.
 - **Airtightness and insulation slow the heat coming in, but cannot remove what is already inside.** Getting rid of heat and moisture takes power.
 
 The model does not account for moisture soaked up by plaster, wood and furnishings, so the indoor humidity peaks are probably somewhat overstated.
 
 #### What this means
 
-- Exterior blinds and a heat pump running on backup power are not considered feasible for this house, so neither is included.
-- Plan for occupants to go somewhere cooler if power is out during a heat wave.
+- Exterior blinds are not considered feasible except at the bulkhead, and a heat pump running on backup power is not considered feasible. Neither is included in this test.
+- Plan for occupants to go somewhere cooler if power is out during a heat wave. Until then, the cellar is the coolest part of the house.
 - The normal cooling system covers hot weather whenever there is power. This test is only about an outage.
 
 <PrintableEmbed id="summer-plot-1" title="Summer: Heat Index" printSrc="/assets/resilience/summer-1.svg" width={1200} height={650}>

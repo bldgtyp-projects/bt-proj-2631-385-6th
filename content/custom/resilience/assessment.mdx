@@ -17,13 +17,21 @@ LaGuardia, with the two outage weeks adjusted to REVIVE extremes (ASHRAE 2025: a
 - The model assumes five occupants (per the REVIVE 4-bedroom occupancy rule, versus 3.1 occupants in PHPP's standardized
   TFA formula) and an airtightness of 1.0 ACH50.
 - Neighboring buildings and trees are included as shading.
+- Each floor is modeled as its own zone. Air moves between floors through the stair and floor openings at an assumed
+  rate; sunlight and radiant heat stay on the floor where they arrive.
+- **The model does not simulate warm air rising.** It moves the same amount of air up and down between floors, whatever
+  their temperatures. In the real house, warm air would rise up the stair, so the upper floors would likely be somewhat
+  warmer than shown: better in winter, worse in summer. We have not tested by how much.
 - Each run covers nine days: one normal day, the seven-day outage, and one day of recovery.
 - There is no active dehumidification in either season.
-- Results are reported for five zones: cellar, first, second and third floors, and the bulkhead.
+- Floor-by-floor results cover five zones: cellar, first, second and third floors, and the bulkhead.
 
 #### Phius REVIVE criteria
 
-To pass, every zone has to meet both criteria for its season.
+**Pass or fail is judged for the house as a whole.** REVIVE applies its criteria to each "thermal block", and we treat this
+single-family house as one block: the hourly results of the floors are averaged, weighted by air volume, and the criteria
+are applied to that average. **Results are also shown floor by floor to give the detail**, since some floors get colder or
+hotter than the average. A single floor crossing a limit does not by itself fail the house.
 
 | Season | Criterion | REVIVE |
 | --- | --- | --- |
