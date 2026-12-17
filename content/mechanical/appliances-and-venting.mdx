@@ -1,45 +1,33 @@
 ---
 kicker: "05"
 title: "Appliances and Venting"
-dek: "Coordinate range exhaust, combustion risk, and makeup-air requirements."
+dek: "Range hoods, dryers, and balancing indoor air quality with an airtight envelope."
 ---
 
-#### Kitchen venting
+#### Standard Passive House approach: recirculating hood & ventless dryer
 
-Kitchen venting should be provided at the lowest rate that satisfies regulations. For gas cooking, this flow rate will
-be specified by code. For electric cooking, limit exhaust hood airflow to 200-400 cfm maximum through the selection of
-an appropriately sized hood. The Home Ventilation Institute (HVI) specifies a minimum of 40 cfm and recommends 100 cfm
-per linear foot of range. For effective kitchen venting, sizing and placement of the hood can be more important than the
-air flow rate, as sizing and placement effect the capture efficiency of the hood. Hoods should be as low as practical,
-extend beyond the range by approximately six inches at the sides and be as deep as possible without interfering with use
-of the range.
-
-#### Makeup air systems
-
-In order to properly vent any exhaust air appliances (clothes dryers, kitchen hoods, etc..) in an air-tight home, a
-dedicated makeup air system may be necessary. This is especially true of homes with combustion appliances (e.g. wood
-stoves/fireplaces) located indoors. In this scenario, makeup air from an automatic makeup air fan is used to balance out
-the exhausted air.
-
-Note that for most cases we do NOT recommend this strategy as it is costly, complicated, and adds considerable
-complexity to the envelope construction (insulation, air-sealing) and represents a significant energy penalty to
-heat/cool the makeup air.
+Our energy model follows the standard PHI assumption: **electric or induction cooking with a recirculating range hood** (grease + activated-carbon filtration paired with nearby ERV extract) and a **ventless (condensing or heat-pump) clothes dryer**. This is the simplest, lowest-cost way to keep the envelope airtight—it avoids extra wall penetrations, eliminates makeup-air requirements, and carries no ventilation heat-loss penalty under PHI rules. We strongly recommend a ventless clothes dryer either way.
 
 <div class="btwr-callout btwr-callout--critical">
   <span>
-    Wherever possible, the use of all-electric systems should be considered, and combustion appliances should be
-    installed only in outdoor locations (porches, decks, etc.).
+    Whenever possible, stick to all-electric appliances indoors and keep open-combustion appliances (grills, fire pits, gas ranges) outdoors.
   </span>
 </div>
 
-Heating / Cooling of any outdoor makeup air may be needed once it enters the habitable space. Self-closing (magnetic)
-dampers should be included on all ducting to prevent air infiltration / exfiltration when the appliances are not in use.
-In order not to compromise occupant comfort when makeup air is being supplied to the home, a high output heating element
-will need to be sized and installed to heat the incoming volume of air to a comfortable temperature.
+#### Ducted kitchen range hoods (recommended for indoor air quality)
 
-There are several good, self-modulating makeup air system (MUAS) and corresponding makeup air heater (MUAH) which could
-be a good fit for this project:
+Even with electric or induction cooking, **we think a modestly sized ducted range hood is a good idea and well worth the extra detailing**—consistent with **EPA Indoor airPLUS** guidance. Direct exterior exhaust removes cooking smoke, fine particulates, moisture, and odors at the source far more effectively than recirculating filters.
 
+When specifying a ducted range hood in an airtight townhouse:
+1. **Size modestly and focus on capture:** Target roughly 200–400 cfm for electric/induction cooking (HVI recommends 40–100 cfm per linear foot of range; keeping airflow ≤ 400 cfm avoids triggering code-mandated mechanical makeup air in many configurations, though airtight homes still benefit from a pressure-relief or makeup-air strategy). Good hood geometry matters more than brute airflow—mount the hood as low as practical, extend it about 6 inches beyond each side of the range where possible, and choose a deep canopy.
+2. **Detail the penetration tightly:** Include a tight-sealing, self-closing, motorized exterior damper, insulate the exterior duct run, and air-seal the envelope penetration continuously.
+3. **Energy model note:** If a ducted hood is selected, we can update the PHPP model to account for the intermittent exhaust airflow, fan power, and duct penetration thermal bridge (and any makeup-air heater, if used).
+
+#### Makeup air systems (when high-flow vented exhaust is used)
+
+When high-flow exhaust runs in a tight home, an automatic **makeup air system (MUAS)** with a **makeup air heater (MUAH)** is needed to prevent depressurization and freezing drafts—especially if any indoor combustion appliances are present. Include self-closing mechanical dampers on all exterior ducts so air does not leak when appliances are off. Self-modulating systems well suited to residential projects include:
+
+- [Fantech MUAS](https://www.fantech.net/) (paired with MUAH electric duct heater)
 - [Electro Industries](https://electromn.com/make-up-air-2/)
 - [Neptronic](https://www.neptronic.com/cmu/)
 
@@ -48,17 +36,17 @@ be a good fit for this project:
   alt="Diagram showing a makeup air system with ducting and a heating element."
 />
 
-#### Makeup air system commissioning
+#### Makeup air commissioning
 
 <div class="btwr-callout btwr-callout--critical">
   <span>
-    Proper commissioning and continued maintenance of the makeup air system is critical to the safe operation of the
-    home, particularly when combustion appliances are present.
+    Proper commissioning and ongoing maintenance of any makeup air system is critical for safe operation, particularly if combustion appliances are present.
   </span>
 </div>
 
-Several things should be kept in mind when configuring such a system:
+If a makeup air system is installed, keep four detailing rules in mind:
 
-1. Ensure airtightness at all envelope penetrations. 2. All ducting insulated with vapor-closed insulation (min 2") and
-vapor-closed tape all joints. 3. Provide no more than 60% of the make-up air at base of range/oven. 4. For Gas cooking,
-follow all local code requirements and manufacturer's instructions.
+1. Seal all duct penetrations tightly to the building air barrier.
+2. Insulate all exterior-connected ducting with vapor-closed insulation (min. 2") and seal all joints with vapor-closed tape.
+3. Deliver no more than 60% of makeup air at the base of the range/oven.
+4. For gas cooking, follow all local NYC code requirements and manufacturer instructions.

@@ -1,0 +1,74 @@
+---
+kicker: "02"
+title: "Summer heat and humidity"
+---
+
+import plot1 from "./summer-plot-1.html?raw";
+import plot2 from "./summer-plot-2.html?raw";
+import plot3 from "./summer-plot-3.html?raw";
+import enhancement from "./summer-plots.js?raw";
+
+[Heat Index](https://www.weather.gov/safety/heat-index) combines temperature and humidity into one felt
+temperature. The aim is to keep every zone below the Danger band for the whole outage.
+
+<div class="btwr-callout btwr-callout--critical">
+  <strong>Key Result:</strong>
+  <span>The house does not pass the summer test. Every floor reaches dangerous heat during the outage.</span>
+</div>
+
+#### Summer results
+
+| Zone | Hours in Danger band (of 168) | Peak Heat Index | Peak air temperature | Deadly days | REVIVE |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Cellar | 51 | 116°F (46.4°C) | 90°F (32.2°C) | 4 | Fails |
+| First floor | 53 | 116°F (46.7°C) | 91°F (32.6°C) | 4 | Fails |
+| Second floor | 53 | 116°F (46.7°C) | 91°F (32.7°C) | 4 | Fails |
+| Third floor | 53 | 116°F (46.8°C) | 91°F (32.8°C) | 4 | Fails |
+| Bulkhead | 54 | 117°F (47.4°C) | 92°F (33.3°C) | 4 | Fails |
+
+- **Every floor spends more than two days of the week in the Danger band**, and on four of the seven days crosses the "deadly day" line.
+- **No floor is a safe place to retreat to.** All five zones behave much alike, including the cellar.
+- **Humidity drives much of the risk.** Air temperature peaks near 92°F (33°C), but relative humidity climbs to nearly 100%, which pushes Heat Index far above the air temperature.
+
+#### Why the summer test is so hard to pass
+
+Meeting the REVIVE summer requirements with no power is very difficult here, mainly because of the heat and humidity together.
+
+- **The test week is severe.** Outdoor air reaches about 103°F (39°C) and only drops to about 73°F (23°C) at its coolest. The air is also very moist, with an average daily dew point of up to about 71°F (22°C).
+- **Humidity matters as much as temperature.** At 90°F (32°C), the Heat Index is about 95°F (35°C) at 50% relative humidity, but about 122°F (50°C) at 90%.
+- **Moisture builds up indoors.** People add moisture by breathing and sweating. Without cooling or dehumidification nothing removes it, and with little air moving through the house, indoor air can become more humid than outdoors.
+- **Night ventilation gives limited relief.** REVIVE allows windows to open only at night, and only when it is at least 2.7°F (1.5°C) cooler outside. On the hottest nights this rarely happens, and the outdoor air that does come in is itself warm and humid.
+- **Sun through the windows adds the most heat.** Shade helps considerably, but exterior blinds did not produce a pass in our earlier tests, and they are not considered feasible here.
+- **Airtightness and insulation slow the heat coming in, but cannot remove what is already inside.** Getting rid of heat and moisture takes power.
+
+The model does not account for moisture soaked up by plaster, wood and furnishings, so the indoor humidity peaks are probably somewhat overstated.
+
+#### What this means
+
+- Exterior blinds and a heat pump running on backup power are not considered feasible for this house, so neither is included.
+- Plan for occupants to go somewhere cooler if power is out during a heat wave.
+- The normal cooling system covers hot weather whenever there is power. This test is only about an outage.
+
+<PrintableEmbed id="summer-plot-1" title="Summer: Heat Index" printSrc="/assets/resilience/summer-1.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Summer Heat Index" set:html={plot1} />
+</PrintableEmbed>
+
+<PrintableEmbed id="summer-plot-2" title="Summer: Air Temperature" printSrc="/assets/resilience/summer-2.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Summer Air Temperature" set:html={plot2} />
+</PrintableEmbed>
+
+<PrintableEmbed id="summer-plot-3" title="Summer: Relative Humidity" printSrc="/assets/resilience/summer-3.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Summer Relative Humidity" set:html={plot3} />
+</PrintableEmbed>
+
+<script is:inline set:html={enhancement}></script>
+
+### Summer data and detailed plots
+
+These simulation files are in SI units (°C).
+
+- [Heat Index, air temperature and humidity](/downloads/resilience/summer_heat_index.html)
+- [Outdoor environment](/downloads/resilience/summer_outdoor_environment.html)
+- [Fresh-air ventilation](/downloads/resilience/summer_ventilation.html)
+- [Energy flow](/downloads/resilience/summer_energy_flow.html)
+- [Hourly Heat Index data (CSV)](/downloads/resilience/resilience_heat_index_data.csv)

@@ -1,0 +1,33 @@
+---
+kicker: "01"
+title: "Outage assessment"
+---
+
+Alongside the annual energy model (PHPP), we ran an hourly model of the house through two week-long
+power outages: a **summer heat wave, July 6 to 12**, and a **winter cold snap, February 3 to 9**.
+Because PHI EnerPHit does not include a power-outage survivability criterion, this supplemental test follows the
+[Phius REVIVE 2024 protocol](https://www.phius.org/phius-revive-2024-standard-document),
+which sets the weather, occupancy and habitability limits. The weather is a typical year for New York
+LaGuardia, with the two outage weeks adjusted to REVIVE extremes (ASHRAE 2025: a low of 2°F (-16.4°C) and a high of 103°F (39.6°C)).
+
+- The envelope is the recommended design (variant 4, PH Windows).
+- Winter is fully passive: no heating, and windows stay closed. The energy-recovery ventilator (ERV) keeps running on a
+  small backup battery (~50–100 W draw, far smaller than the multi-kW backup system a cooling heat pump would require).
+- Summer is passive: no cooling and no exterior blinds, with windows open at night (8 pm to 4 am) when it is cooler outside.
+- The model assumes five occupants (per the REVIVE 4-bedroom occupancy rule, versus 3.1 occupants in PHPP's standardized
+  TFA formula) and an airtightness of 1.0 ACH50.
+- Neighboring buildings and trees are included as shading.
+- Each run covers nine days: one normal day, the seven-day outage, and one day of recovery.
+- There is no active dehumidification in either season.
+- Results are reported for five zones: cellar, first, second and third floors, and the bulkhead.
+
+#### Phius REVIVE criteria
+
+To pass, every zone has to meet both criteria for its season.
+
+| Season | Criterion | REVIVE |
+| --- | --- | --- |
+| Summer | No hours with [Heat Index](https://www.weather.gov/safety/heat-index) in the Danger band, 103°F (39.4°C) or higher | §6.4.2(a) |
+| Summer | No "deadly days", where the day's mean temperature and humidity cross the survivability line | §6.4.2(b) |
+| Winter | No hours below 36°F (2.2°C) Standard Effective Temperature (SET) | §6.3.2(a) |
+| Winter | At most 216 °F-hours (120 °C-hours) of SET below 54°F (12.2°C) | §6.3.2(b) |

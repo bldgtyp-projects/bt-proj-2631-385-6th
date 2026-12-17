@@ -1,0 +1,348 @@
+[
+  {
+    "season": "summer",
+    "plot": 1,
+    "title": "Zone Heat Index [\u00b0F]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 77.69,
+        "max": 115.54
+      },
+      "First floor": {
+        "min": 77.74,
+        "max": 116.08
+      },
+      "Second floor": {
+        "min": 77.7,
+        "max": 116.12
+      },
+      "Third floor": {
+        "min": 77.84,
+        "max": 116.15
+      },
+      "Bulkhead": {
+        "min": 76.92,
+        "max": 117.39
+      }
+    },
+    "source_html": "16_REVIVE/summer/summer_heat_index.html",
+    "source_html_sha256": "dc9ccbb02e7328b39e33fd3efdbf089f18194ab0ce3aad38f70dc1e426430f8a",
+    "simulation_folder": "16_REVIVE/summer/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/summer/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/summer/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "90a7f6c1b161f06e31503f94c7f27afe59848faf7e5f9dc8ce30753f9c861cab",
+    "source_idf": "16_REVIVE/summer/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "e6bae47f4dde55b4aa15f7d1ec6284f7186e20f3ca35ffd83614ba4909ec91bb",
+    "source_sql": "16_REVIVE/summer/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "698ebb3a12d027e7ce525d18f67cfc442e843fddd34602a0a6a587e41a99f24c",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 7/6 to 7/12"
+  },
+  {
+    "season": "summer",
+    "plot": 2,
+    "title": "Zone Dry-Bulb Air Temperature [\u00b0F]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 77.05,
+        "max": 89.9
+      },
+      "First floor": {
+        "min": 77.19,
+        "max": 90.72
+      },
+      "Second floor": {
+        "min": 77.22,
+        "max": 90.88
+      },
+      "Third floor": {
+        "min": 77.23,
+        "max": 91.07
+      },
+      "Bulkhead": {
+        "min": 76.83,
+        "max": 91.91
+      },
+      "Outdoor": {
+        "min": 73.34,
+        "max": 102.71
+      }
+    },
+    "source_html": "16_REVIVE/summer/summer_heat_index.html",
+    "source_html_sha256": "dc9ccbb02e7328b39e33fd3efdbf089f18194ab0ce3aad38f70dc1e426430f8a",
+    "simulation_folder": "16_REVIVE/summer/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/summer/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/summer/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "90a7f6c1b161f06e31503f94c7f27afe59848faf7e5f9dc8ce30753f9c861cab",
+    "source_idf": "16_REVIVE/summer/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "e6bae47f4dde55b4aa15f7d1ec6284f7186e20f3ca35ffd83614ba4909ec91bb",
+    "source_sql": "16_REVIVE/summer/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "698ebb3a12d027e7ce525d18f67cfc442e843fddd34602a0a6a587e41a99f24c",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 7/6 to 7/12"
+  },
+  {
+    "season": "summer",
+    "plot": 3,
+    "title": "Zone Air Relative Humidity [%]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 41.39,
+        "max": 99.79
+      },
+      "First floor": {
+        "min": 40.67,
+        "max": 98.82
+      },
+      "Second floor": {
+        "min": 40.37,
+        "max": 98.46
+      },
+      "Third floor": {
+        "min": 40.07,
+        "max": 98.17
+      },
+      "Bulkhead": {
+        "min": 40.24,
+        "max": 98.16
+      },
+      "Outdoor": {
+        "min": 33.58,
+        "max": 100.0
+      }
+    },
+    "source_html": "16_REVIVE/summer/summer_heat_index.html",
+    "source_html_sha256": "dc9ccbb02e7328b39e33fd3efdbf089f18194ab0ce3aad38f70dc1e426430f8a",
+    "simulation_folder": "16_REVIVE/summer/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/summer/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/summer/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "90a7f6c1b161f06e31503f94c7f27afe59848faf7e5f9dc8ce30753f9c861cab",
+    "source_idf": "16_REVIVE/summer/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "e6bae47f4dde55b4aa15f7d1ec6284f7186e20f3ca35ffd83614ba4909ec91bb",
+    "source_sql": "16_REVIVE/summer/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "698ebb3a12d027e7ce525d18f67cfc442e843fddd34602a0a6a587e41a99f24c",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 7/6 to 7/12"
+  },
+  {
+    "season": "winter",
+    "plot": 1,
+    "title": "Zone Standard Effective Temperature (SET) [\u00b0F]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 56.52,
+        "max": 72.33
+      },
+      "First floor": {
+        "min": 55.5,
+        "max": 73.17
+      },
+      "Second floor": {
+        "min": 55.42,
+        "max": 72.91
+      },
+      "Third floor": {
+        "min": 55.06,
+        "max": 72.78
+      },
+      "Bulkhead": {
+        "min": 54.07,
+        "max": 73.48
+      }
+    },
+    "source_html": "16_REVIVE/winter/winter_SET_temperature.html",
+    "source_html_sha256": "c290bc3ce925617ff2a41a495bf2d987a5ff6d7273bccf1fbb5b19536b479af5",
+    "simulation_folder": "16_REVIVE/winter/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/winter/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/winter/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "671ca17d57fba21d7526ec6c969ecb6a77c05c2a7d2a11f190b766bce612612d",
+    "source_idf": "16_REVIVE/winter/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "ca467bbba3a54e1a090436347d4dae5cd165feb598f59c348e962701fd5d547f",
+    "source_sql": "16_REVIVE/winter/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "5b822fe96496424dcc9b45682f5542924af6b33b24b3f11e4a415986f4c586ca",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 2/3 to 2/9"
+  },
+  {
+    "season": "winter",
+    "plot": 2,
+    "title": "Zone Dry-Bulb Air Temperature [\u00b0F]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 48.64,
+        "max": 66.98
+      },
+      "First floor": {
+        "min": 47.42,
+        "max": 67.56
+      },
+      "Second floor": {
+        "min": 47.12,
+        "max": 67.44
+      },
+      "Third floor": {
+        "min": 46.49,
+        "max": 67.2
+      },
+      "Bulkhead": {
+        "min": 45.23,
+        "max": 67.77
+      },
+      "Outdoor": {
+        "min": 2.47,
+        "max": 34.97
+      }
+    },
+    "source_html": "16_REVIVE/winter/winter_SET_temperature.html",
+    "source_html_sha256": "c290bc3ce925617ff2a41a495bf2d987a5ff6d7273bccf1fbb5b19536b479af5",
+    "simulation_folder": "16_REVIVE/winter/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/winter/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/winter/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "671ca17d57fba21d7526ec6c969ecb6a77c05c2a7d2a11f190b766bce612612d",
+    "source_idf": "16_REVIVE/winter/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "ca467bbba3a54e1a090436347d4dae5cd165feb598f59c348e962701fd5d547f",
+    "source_sql": "16_REVIVE/winter/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "5b822fe96496424dcc9b45682f5542924af6b33b24b3f11e4a415986f4c586ca",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 2/3 to 2/9"
+  },
+  {
+    "season": "winter",
+    "plot": 3,
+    "title": "Zone Air Relative Humidity [%]",
+    "outage_window_summary": {
+      "Cellar": {
+        "min": 11.8,
+        "max": 35.38
+      },
+      "First floor": {
+        "min": 11.92,
+        "max": 36.18
+      },
+      "Second floor": {
+        "min": 11.84,
+        "max": 36.09
+      },
+      "Third floor": {
+        "min": 11.72,
+        "max": 36.11
+      },
+      "Bulkhead": {
+        "min": 11.64,
+        "max": 37.02
+      },
+      "Outdoor": {
+        "min": 20.83,
+        "max": 100.0
+      }
+    },
+    "source_html": "16_REVIVE/winter/winter_SET_temperature.html",
+    "source_html_sha256": "c290bc3ce925617ff2a41a495bf2d987a5ff6d7273bccf1fbb5b19536b479af5",
+    "simulation_folder": "16_REVIVE/winter/unnamed/openstudio",
+    "source_weather": "/Users/johnmitchell/ladybug_tools/resources/weather/Phius_REVIVE_2024_USA_NY_New.York-LaGuardia.AP.725030_TMY3.epw",
+    "source_weather_sha256": "cbedc086e95c8195b000ef3730a69039004a507a7ae7ae48bb1f5a59b5a3f688",
+    "source_hbjson": "16_REVIVE/winter/unnamed/openstudio/unnamed.hbjson",
+    "source_hbjson_sha256": "0f4be6b1d4ce8907d47604936dda786804bf284fcff4dd7a55485a4579e1005a",
+    "source_seed_osm": "16_REVIVE/winter/unnamed/openstudio/in.osm",
+    "source_seed_osm_sha256": "671ca17d57fba21d7526ec6c969ecb6a77c05c2a7d2a11f190b766bce612612d",
+    "source_idf": "16_REVIVE/winter/unnamed/openstudio/run/in.idf",
+    "source_idf_sha256": "ca467bbba3a54e1a090436347d4dae5cd165feb598f59c348e962701fd5d547f",
+    "source_sql": "16_REVIVE/winter/unnamed/openstudio/run/eplusout.sql",
+    "source_sql_sha256": "5b822fe96496424dcc9b45682f5542924af6b33b24b3f11e4a415986f4c586ca",
+    "workflow_steps": [
+      {
+        "arguments": {},
+        "measure_dir_name": "revive_kiva_foundation"
+      },
+      {
+        "arguments": {},
+        "measure_dir_name": "set_revive_people_eplus"
+      }
+    ],
+    "measures_sha256": {
+      "revive_kiva_foundation": "6109de67b72e852ebe718e07c15d1a28aaf18a1a3163abec83b337fc5fcbd35d"
+    },
+    "temperature_conversion": "F = C * 1.8 + 32; RH unchanged",
+    "x_axis": "honeybee-REVIVE synthetic 2021 calendar; outage 2/3 to 2/9"
+  }
+]

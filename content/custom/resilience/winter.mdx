@@ -1,0 +1,62 @@
+---
+kicker: "03"
+title: "Winter temperatures and comfort"
+---
+
+import plot1 from "./winter-plot-1.html?raw";
+import plot2 from "./winter-plot-2.html?raw";
+import plot3 from "./winter-plot-3.html?raw";
+import enhancement from "./winter-plots.js?raw";
+
+**Standard Effective Temperature (SET)**, defined in ASHRAE Standard 55, describes how warm a room feels once
+surface temperatures, humidity, air movement and clothing are all considered. REVIVE sets a life-safety line
+at 36°F (2.2°C) SET and limits the total time spent below 54°F (12.2°C) SET.
+
+<div class="btwr-callout">
+  <strong>Key Result:</strong>
+  <span>The house passes in winter with no heating. Every zone stays above both SET limits for the full week, though the bulkhead ends only just above 54°F (12.2°C).</span>
+</div>
+
+#### Winter results
+
+| Zone | Lowest SET | Lowest air temperature | °F-hours of SET below 54°F (12.2°C) | REVIVE |
+| --- | ---: | ---: | ---: | --- |
+| Cellar | 56°F (13.6°C) | 49°F (9.3°C) | 0 | Passes |
+| First floor | 56°F (13.1°C) | 47°F (8.6°C) | 0 | Passes |
+| Second floor | 55°F (13.0°C) | 47°F (8.4°C) | 0 | Passes |
+| Third floor | 55°F (12.8°C) | 46°F (8.1°C) | 0 | Passes |
+| Bulkhead | 54°F (12.3°C) | 45°F (7.4°C) | 0 | Passes |
+
+Outdoor air falls to about 2°F (−16°C). The house cools slowly from about 68°F (20°C) and never approaches the 36°F (2.2°C) life-safety line. Indoor humidity drops to between about 12% and 37%.
+
+#### Improving performance
+
+- No design changes are needed for winter resilience.
+- Keep the insulation levels, windows and 1.0 ACH50 airtightness target of the recommended design; these results depend on them.
+- Include the ERV on the backup power supply so fresh air continues through an outage.
+- The bulkhead is the coldest zone, so take care with its insulation and air-barrier details.
+
+<PrintableEmbed id="winter-plot-1" title="Winter: Standard Effective Temperature" printSrc="/assets/resilience/winter-1.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Winter Standard Effective Temperature" set:html={plot1} />
+</PrintableEmbed>
+
+<PrintableEmbed id="winter-plot-2" title="Winter: Air Temperature" printSrc="/assets/resilience/winter-2.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Winter Air Temperature" set:html={plot2} />
+</PrintableEmbed>
+
+<PrintableEmbed id="winter-plot-3" title="Winter: Relative Humidity" printSrc="/assets/resilience/winter-3.svg" width={1200} height={650}>
+  <div class="btwr-plotly-embed" role="group" aria-label="Winter Relative Humidity" set:html={plot3} />
+</PrintableEmbed>
+
+<script is:inline set:html={enhancement}></script>
+
+### Winter data and detailed plots
+
+These simulation files are in SI units (°C).
+
+- [SET, air temperature and humidity](/downloads/resilience/winter_SET_temperature.html)
+- [Outdoor environment](/downloads/resilience/winter_outdoor_environment.html)
+- [Fresh-air ventilation](/downloads/resilience/winter_ventilation.html)
+- [Energy flow](/downloads/resilience/winter_energy_flow.html)
+- [Envelope details](/downloads/resilience/winter_envelope_details.html)
+- [Hourly SET data (CSV)](/downloads/resilience/resilience_SET_temperature.csv)

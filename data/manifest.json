@@ -1,9 +1,55 @@
 {
-  "status": "pending",
-  "project": {
-    "slug": "0000-example-report",
-    "name": "Example Passive House Report"
-  },
-  "schema_version": "0.1.0",
-  "variants": []
+  "schema_version": "1.0.0",
+  "phpp_version": "10.6",
+  "generated_at": "2026-12-16T23:42:10.613841Z",
+  "generator": "btwr@0.0.1",
+  "status": "ok",
+  "variants": [
+    {
+      "id": "code_min",
+      "name": "Code Min",
+      "order": 0,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "G"
+    },
+    {
+      "id": "ph_assemblies",
+      "name": "PH Assemblies",
+      "order": 1,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "H"
+    },
+    {
+      "id": "airtightness_erv",
+      "name": "Airtightness + ERV",
+      "order": 2,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "I"
+    },
+    {
+      "id": "ph_windows",
+      "name": "PH Windows",
+      "order": 3,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "J"
+    },
+    {
+      "id": "smartrock_walls",
+      "name": "Smartrock Walls",
+      "order": 4,
+      "color": "auto",
+      "recommended": true,
+      "source_column": "K"
+    }
+  ],
+  "recommended_variant_id": "smartrock_walls",
+  "source_workbook": {
+    "path": "/Users/johnmitchell/Dropbox/bldgtyp/2631 {IA} 385 6th Ave/07_PHPP/2631 385 6th Ave.xlsx",
+    "sha256": "9127e3f6ab8f88d246a295bb309ab114969344fcd6b785cbdd4d171eba8d4454",
+    "size_bytes": 12848805
+  }
 }

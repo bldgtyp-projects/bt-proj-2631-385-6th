@@ -1,0 +1,411 @@
+metric_group,end_use,variant_id,units,value,source_field_id,source_label,excel_row
+site_energy,heating,code_min,kWh,7171.45974532,site_energy.heating,Heating,423
+site_energy,cooling,code_min,kWh,2920.41980031,site_energy.cooling,Cooling,424
+site_energy,dhw,code_min,kWh,5817.04186474,site_energy.dhw,DHW,425
+site_energy,dishwashing,code_min,kWh,194.233337458,site_energy.dishwashing,Dishwashing,426
+site_energy,clothes_washing,code_min,kWh,147.844193622,site_energy.clothes_washing,Clothes Washing,427
+site_energy,clothes_drying,code_min,kWh,299.115544558,site_energy.clothes_drying,Clothes Drying,428
+site_energy,refrigerator,code_min,kWh,222.65,site_energy.refrigerator,Refrigerator,429
+site_energy,cooking,code_min,kWh,393.234577579,site_energy.cooking,Cooking,430
+site_energy,phi_lighting,code_min,kWh,190.262618016,site_energy.phi_lighting,PHI Lighting,431
+site_energy,phi_consumer_elec,code_min,kWh,592.602534032,site_energy.phi_consumer_elec,PHI Consumer Elec.,432
+site_energy,phi_small_appliances,code_min,kWh,64.4060841644,site_energy.phi_small_appliances,PHI Small Appliances,433
+site_energy,phius_int_lighting,code_min,kWh,0,site_energy.phius_int_lighting,Phius Int. Lighting,434
+site_energy,phius_ext_lighting,code_min,kWh,0,site_energy.phius_ext_lighting,Phius Ext. Lighting,435
+site_energy,phius_mel,code_min,kWh,0,site_energy.phius_mel,Phius MEL,436
+site_energy,aux_elec,code_min,kWh,0,site_energy.aux_elec,Aux Elec,437
+site_energy,solar_pv,code_min,kWh,0,site_energy.solar_pv,Solar PV,438
+primary_energy,heating,code_min,kWh,18645.7953378,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,code_min,kWh,18645.7953378,primary_energy.heating,Heating,441
+primary_energy,cooling,code_min,kWh,7593.0914808,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,code_min,kWh,7593.0914808,primary_energy.cooling,Cooling,442
+primary_energy,dhw,code_min,kWh,6740.49094747,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,code_min,kWh,6740.49094747,primary_energy.dhw,DHW,443
+primary_energy,dishwashing,code_min,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+phius_net_source_energy,dishwashing,code_min,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+primary_energy,clothes_washing,code_min,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+phius_net_source_energy,clothes_washing,code_min,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+primary_energy,clothes_drying,code_min,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+phius_net_source_energy,clothes_drying,code_min,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+primary_energy,refrigerator,code_min,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+phius_net_source_energy,refrigerator,code_min,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+primary_energy,cooking,code_min,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+phius_net_source_energy,cooking,code_min,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+primary_energy,phi_lighting,code_min,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+phius_net_source_energy,phi_lighting,code_min,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+primary_energy,phi_consumer_elec,code_min,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+phius_net_source_energy,phi_consumer_elec,code_min,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+primary_energy,phi_small_appliances,code_min,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+phius_net_source_energy,phi_small_appliances,code_min,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+primary_energy,phius_int_lighting,code_min,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+phius_net_source_energy,phius_int_lighting,code_min,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+primary_energy,phius_ext_lighting,code_min,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+phius_net_source_energy,phius_ext_lighting,code_min,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+primary_energy,phius_mel,code_min,kWh,0,primary_energy.phius_mel,Phius MEL,454
+phius_net_source_energy,phius_mel,code_min,kWh,0,primary_energy.phius_mel,Phius MEL,454
+primary_energy,aux_elec,code_min,kWh,0,primary_energy.aux_elec,Aux Elec,455
+phius_net_source_energy,aux_elec,code_min,kWh,0,primary_energy.aux_elec,Aux Elec,455
+primary_energy,solar_pv,code_min,kWh,0,primary_energy.solar_pv,Solar PV,456
+phius_net_source_energy,solar_pv,code_min,kWh,0,primary_energy.solar_pv,Solar PV,456
+per,heating,code_min,kWh,10757.189618,primary_energy_renewable.heating,Heating,520
+per,cooling,code_min,kWh,4742.80399445,primary_energy_renewable.cooling,Cooling,521
+per,dhw,code_min,kWh,10043.1253048,primary_energy_renewable.dhw,DHW,522
+per,dishwashing,code_min,kWh,233.08000495,primary_energy_renewable.dishwashing,Dishwashing,523
+per,clothes_washing,code_min,kWh,177.413032347,primary_energy_renewable.clothes_washing,Clothes Washing,524
+per,clothes_drying,code_min,kWh,358.93865347,primary_energy_renewable.clothes_drying,Clothes Drying,525
+per,refrigerator,code_min,kWh,267.18,primary_energy_renewable.refrigerator,Refrigerator,526
+per,cooking,code_min,kWh,471.881493095,primary_energy_renewable.cooking,Cooking,527
+per,phi_lighting,code_min,kWh,228.315141619,primary_energy_renewable.phi_lighting,PHI Lighting,528
+per,phi_consumer_elec,code_min,kWh,711.123040838,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,529
+per,phi_small_appliances,code_min,kWh,77.2873009972,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,530
+per,phius_int_lighting,code_min,kWh,0,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,531
+per,phius_ext_lighting,code_min,kWh,0,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,532
+per,phius_mel,code_min,kWh,0,primary_energy_renewable.phius_mel,Phius MEL,533
+per,aux_elec,code_min,kWh,0,primary_energy_renewable.aux_elec,Aux Elec,534
+per,solar_pv,code_min,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
+co2e,heating,code_min,tonsCO2e,2.06433738955,co2e.heating,Heating,502
+co2e,cooling,code_min,tonsCO2e,0.840656156632,co2e.cooling,Cooling,503
+co2e,dhw,code_min,tonsCO2e,1.0784522585,co2e.dhw,DHW,504
+co2e,dishwashing,code_min,tonsCO2e,0.0559109518913,co2e.dishwashing,Dishwashing,505
+co2e,clothes_washing,code_min,tonsCO2e,0.0425576253036,co2e.clothes_washing,Clothes Washing,506
+co2e,clothes_drying,code_min,tonsCO2e,0.0861017734679,co2e.clothes_drying,Clothes Drying,507
+co2e,refrigerator,code_min,tonsCO2e,0.064090817784,co2e.refrigerator,Refrigerator,508
+co2e,cooking,code_min,tonsCO2e,0.113194366306,co2e.cooking,Cooking,509
+co2e,phi_lighting,code_min,tonsCO2e,0.0547679621934,co2e.phi_lighting,PHI Lighting,510
+co2e,phi_consumer_elec,code_min,tonsCO2e,0.170583341689,co2e.phi_consumer_elec,PHI Consumer Elec.,511
+co2e,phi_small_appliances,code_min,tonsCO2e,0.0185395850185,co2e.phi_small_appliances,PHI Small Appliances,512
+co2e,phius_int_lighting,code_min,tonsCO2e,0,co2e.phius_int_lighting,Phius Int. Lighting,513
+co2e,phius_ext_lighting,code_min,tonsCO2e,0,co2e.phius_ext_lighting,Phius Ext. Lighting,514
+co2e,phius_mel,code_min,tonsCO2e,0,co2e.phius_mel,Phius MEL,515
+co2e,aux_elec,code_min,tonsCO2e,0,co2e.aux_elec,Aux Elec,516
+co2e,ipcc_limit,code_min,tonsCO2e,3.14587662063,co2e.ipcc_limit,IPCC Limit,517
+phius_net_source_energy,total,code_min,kWh,38450.6848786,primary_energy.*,Primary Energy total,
+phius_net_source_energy,limit,code_min,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+site_energy,heating,ph_assemblies,kWh,6442.73307312,site_energy.heating,Heating,423
+site_energy,cooling,ph_assemblies,kWh,2883.04584894,site_energy.cooling,Cooling,424
+site_energy,dhw,ph_assemblies,kWh,5819.42297086,site_energy.dhw,DHW,425
+site_energy,dishwashing,ph_assemblies,kWh,194.233337458,site_energy.dishwashing,Dishwashing,426
+site_energy,clothes_washing,ph_assemblies,kWh,147.844193622,site_energy.clothes_washing,Clothes Washing,427
+site_energy,clothes_drying,ph_assemblies,kWh,299.115544558,site_energy.clothes_drying,Clothes Drying,428
+site_energy,refrigerator,ph_assemblies,kWh,222.65,site_energy.refrigerator,Refrigerator,429
+site_energy,cooking,ph_assemblies,kWh,393.234577579,site_energy.cooking,Cooking,430
+site_energy,phi_lighting,ph_assemblies,kWh,190.262618016,site_energy.phi_lighting,PHI Lighting,431
+site_energy,phi_consumer_elec,ph_assemblies,kWh,592.602534032,site_energy.phi_consumer_elec,PHI Consumer Elec.,432
+site_energy,phi_small_appliances,ph_assemblies,kWh,64.4060841644,site_energy.phi_small_appliances,PHI Small Appliances,433
+site_energy,phius_int_lighting,ph_assemblies,kWh,0,site_energy.phius_int_lighting,Phius Int. Lighting,434
+site_energy,phius_ext_lighting,ph_assemblies,kWh,0,site_energy.phius_ext_lighting,Phius Ext. Lighting,435
+site_energy,phius_mel,ph_assemblies,kWh,0,site_energy.phius_mel,Phius MEL,436
+site_energy,aux_elec,ph_assemblies,kWh,0,site_energy.aux_elec,Aux Elec,437
+site_energy,solar_pv,ph_assemblies,kWh,0,site_energy.solar_pv,Solar PV,438
+primary_energy,heating,ph_assemblies,kWh,16751.1059901,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,ph_assemblies,kWh,16751.1059901,primary_energy.heating,Heating,441
+primary_energy,cooling,ph_assemblies,kWh,7495.91920724,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,ph_assemblies,kWh,7495.91920724,primary_energy.cooling,Cooling,442
+primary_energy,dhw,ph_assemblies,kWh,6743.1101642,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,ph_assemblies,kWh,6743.1101642,primary_energy.dhw,DHW,443
+primary_energy,dishwashing,ph_assemblies,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+phius_net_source_energy,dishwashing,ph_assemblies,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+primary_energy,clothes_washing,ph_assemblies,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+phius_net_source_energy,clothes_washing,ph_assemblies,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+primary_energy,clothes_drying,ph_assemblies,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+phius_net_source_energy,clothes_drying,ph_assemblies,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+primary_energy,refrigerator,ph_assemblies,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+phius_net_source_energy,refrigerator,ph_assemblies,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+primary_energy,cooking,ph_assemblies,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+phius_net_source_energy,cooking,ph_assemblies,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+primary_energy,phi_lighting,ph_assemblies,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+phius_net_source_energy,phi_lighting,ph_assemblies,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+primary_energy,phi_consumer_elec,ph_assemblies,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+phius_net_source_energy,phi_consumer_elec,ph_assemblies,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+primary_energy,phi_small_appliances,ph_assemblies,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+phius_net_source_energy,phi_small_appliances,ph_assemblies,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+primary_energy,phius_int_lighting,ph_assemblies,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+phius_net_source_energy,phius_int_lighting,ph_assemblies,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+primary_energy,phius_ext_lighting,ph_assemblies,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+phius_net_source_energy,phius_ext_lighting,ph_assemblies,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+primary_energy,phius_mel,ph_assemblies,kWh,0,primary_energy.phius_mel,Phius MEL,454
+phius_net_source_energy,phius_mel,ph_assemblies,kWh,0,primary_energy.phius_mel,Phius MEL,454
+primary_energy,aux_elec,ph_assemblies,kWh,0,primary_energy.aux_elec,Aux Elec,455
+phius_net_source_energy,aux_elec,ph_assemblies,kWh,0,primary_energy.aux_elec,Aux Elec,455
+primary_energy,solar_pv,ph_assemblies,kWh,0,primary_energy.solar_pv,Solar PV,456
+phius_net_source_energy,solar_pv,ph_assemblies,kWh,0,primary_energy.solar_pv,Solar PV,456
+per,heating,ph_assemblies,kWh,9664.09960967,primary_energy_renewable.heating,Heating,520
+per,cooling,ph_assemblies,kWh,4677.55888464,primary_energy_renewable.cooling,Cooling,521
+per,dhw,ph_assemblies,kWh,10047.2922405,primary_energy_renewable.dhw,DHW,522
+per,dishwashing,ph_assemblies,kWh,233.08000495,primary_energy_renewable.dishwashing,Dishwashing,523
+per,clothes_washing,ph_assemblies,kWh,177.413032347,primary_energy_renewable.clothes_washing,Clothes Washing,524
+per,clothes_drying,ph_assemblies,kWh,358.93865347,primary_energy_renewable.clothes_drying,Clothes Drying,525
+per,refrigerator,ph_assemblies,kWh,267.18,primary_energy_renewable.refrigerator,Refrigerator,526
+per,cooking,ph_assemblies,kWh,471.881493095,primary_energy_renewable.cooking,Cooking,527
+per,phi_lighting,ph_assemblies,kWh,228.315141619,primary_energy_renewable.phi_lighting,PHI Lighting,528
+per,phi_consumer_elec,ph_assemblies,kWh,711.123040838,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,529
+per,phi_small_appliances,ph_assemblies,kWh,77.2873009972,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,530
+per,phius_int_lighting,ph_assemblies,kWh,0,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,531
+per,phius_ext_lighting,ph_assemblies,kWh,0,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,532
+per,phius_mel,ph_assemblies,kWh,0,primary_energy_renewable.phius_mel,Phius MEL,533
+per,aux_elec,ph_assemblies,kWh,0,primary_energy_renewable.aux_elec,Aux Elec,534
+per,solar_pv,ph_assemblies,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
+co2e,heating,ph_assemblies,tonsCO2e,1.85457009396,co2e.heating,Heating,502
+co2e,cooling,ph_assemblies,tonsCO2e,0.829897894306,co2e.cooling,Cooling,503
+co2e,dhw,ph_assemblies,tonsCO2e,1.07888375974,co2e.dhw,DHW,504
+co2e,dishwashing,ph_assemblies,tonsCO2e,0.0559109518913,co2e.dishwashing,Dishwashing,505
+co2e,clothes_washing,ph_assemblies,tonsCO2e,0.0425576253036,co2e.clothes_washing,Clothes Washing,506
+co2e,clothes_drying,ph_assemblies,tonsCO2e,0.0861017734679,co2e.clothes_drying,Clothes Drying,507
+co2e,refrigerator,ph_assemblies,tonsCO2e,0.064090817784,co2e.refrigerator,Refrigerator,508
+co2e,cooking,ph_assemblies,tonsCO2e,0.113194366306,co2e.cooking,Cooking,509
+co2e,phi_lighting,ph_assemblies,tonsCO2e,0.0547679621934,co2e.phi_lighting,PHI Lighting,510
+co2e,phi_consumer_elec,ph_assemblies,tonsCO2e,0.170583341689,co2e.phi_consumer_elec,PHI Consumer Elec.,511
+co2e,phi_small_appliances,ph_assemblies,tonsCO2e,0.0185395850185,co2e.phi_small_appliances,PHI Small Appliances,512
+co2e,phius_int_lighting,ph_assemblies,tonsCO2e,0,co2e.phius_int_lighting,Phius Int. Lighting,513
+co2e,phius_ext_lighting,ph_assemblies,tonsCO2e,0,co2e.phius_ext_lighting,Phius Ext. Lighting,514
+co2e,phius_mel,ph_assemblies,tonsCO2e,0,co2e.phius_mel,Phius MEL,515
+co2e,aux_elec,ph_assemblies,tonsCO2e,0,co2e.aux_elec,Aux Elec,516
+co2e,ipcc_limit,ph_assemblies,tonsCO2e,3.14587662063,co2e.ipcc_limit,IPCC Limit,517
+phius_net_source_energy,total,ph_assemblies,kWh,36461.4424741,primary_energy.*,Primary Energy total,
+phius_net_source_energy,limit,ph_assemblies,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+site_energy,heating,airtightness_erv,kWh,4882.84005584,site_energy.heating,Heating,423
+site_energy,cooling,airtightness_erv,kWh,2273.19232601,site_energy.cooling,Cooling,424
+site_energy,dhw,airtightness_erv,kWh,5825.56085838,site_energy.dhw,DHW,425
+site_energy,dishwashing,airtightness_erv,kWh,194.233337458,site_energy.dishwashing,Dishwashing,426
+site_energy,clothes_washing,airtightness_erv,kWh,147.844193622,site_energy.clothes_washing,Clothes Washing,427
+site_energy,clothes_drying,airtightness_erv,kWh,299.115544558,site_energy.clothes_drying,Clothes Drying,428
+site_energy,refrigerator,airtightness_erv,kWh,222.65,site_energy.refrigerator,Refrigerator,429
+site_energy,cooking,airtightness_erv,kWh,393.234577579,site_energy.cooking,Cooking,430
+site_energy,phi_lighting,airtightness_erv,kWh,190.262618016,site_energy.phi_lighting,PHI Lighting,431
+site_energy,phi_consumer_elec,airtightness_erv,kWh,592.602534032,site_energy.phi_consumer_elec,PHI Consumer Elec.,432
+site_energy,phi_small_appliances,airtightness_erv,kWh,64.4060841644,site_energy.phi_small_appliances,PHI Small Appliances,433
+site_energy,phius_int_lighting,airtightness_erv,kWh,0,site_energy.phius_int_lighting,Phius Int. Lighting,434
+site_energy,phius_ext_lighting,airtightness_erv,kWh,0,site_energy.phius_ext_lighting,Phius Ext. Lighting,435
+site_energy,phius_mel,airtightness_erv,kWh,0,site_energy.phius_mel,Phius MEL,436
+site_energy,aux_elec,airtightness_erv,kWh,0,site_energy.aux_elec,Aux Elec,437
+site_energy,solar_pv,airtightness_erv,kWh,0,site_energy.solar_pv,Solar PV,438
+primary_energy,heating,airtightness_erv,kWh,12695.3841452,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,airtightness_erv,kWh,12695.3841452,primary_energy.heating,Heating,441
+primary_energy,cooling,airtightness_erv,kWh,5910.30004763,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,airtightness_erv,kWh,5910.30004763,primary_energy.cooling,Cooling,442
+primary_energy,dhw,airtightness_erv,kWh,6749.86184048,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,airtightness_erv,kWh,6749.86184048,primary_energy.dhw,DHW,443
+primary_energy,dishwashing,airtightness_erv,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+phius_net_source_energy,dishwashing,airtightness_erv,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+primary_energy,clothes_washing,airtightness_erv,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+phius_net_source_energy,clothes_washing,airtightness_erv,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+primary_energy,clothes_drying,airtightness_erv,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+phius_net_source_energy,clothes_drying,airtightness_erv,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+primary_energy,refrigerator,airtightness_erv,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+phius_net_source_energy,refrigerator,airtightness_erv,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+primary_energy,cooking,airtightness_erv,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+phius_net_source_energy,cooking,airtightness_erv,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+primary_energy,phi_lighting,airtightness_erv,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+phius_net_source_energy,phi_lighting,airtightness_erv,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+primary_energy,phi_consumer_elec,airtightness_erv,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+phius_net_source_energy,phi_consumer_elec,airtightness_erv,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+primary_energy,phi_small_appliances,airtightness_erv,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+phius_net_source_energy,phi_small_appliances,airtightness_erv,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+primary_energy,phius_int_lighting,airtightness_erv,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+phius_net_source_energy,phius_int_lighting,airtightness_erv,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+primary_energy,phius_ext_lighting,airtightness_erv,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+phius_net_source_energy,phius_ext_lighting,airtightness_erv,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+primary_energy,phius_mel,airtightness_erv,kWh,0,primary_energy.phius_mel,Phius MEL,454
+phius_net_source_energy,phius_mel,airtightness_erv,kWh,0,primary_energy.phius_mel,Phius MEL,454
+primary_energy,aux_elec,airtightness_erv,kWh,0,primary_energy.aux_elec,Aux Elec,455
+phius_net_source_energy,aux_elec,airtightness_erv,kWh,0,primary_energy.aux_elec,Aux Elec,455
+primary_energy,solar_pv,airtightness_erv,kWh,0,primary_energy.solar_pv,Solar PV,456
+phius_net_source_energy,solar_pv,airtightness_erv,kWh,0,primary_energy.solar_pv,Solar PV,456
+per,heating,airtightness_erv,kWh,7324.26008376,primary_energy_renewable.heating,Heating,520
+per,cooling,airtightness_erv,kWh,3644.07251735,primary_energy_renewable.cooling,Cooling,521
+per,dhw,airtightness_erv,kWh,10058.0335437,primary_energy_renewable.dhw,DHW,522
+per,dishwashing,airtightness_erv,kWh,233.08000495,primary_energy_renewable.dishwashing,Dishwashing,523
+per,clothes_washing,airtightness_erv,kWh,177.413032347,primary_energy_renewable.clothes_washing,Clothes Washing,524
+per,clothes_drying,airtightness_erv,kWh,358.93865347,primary_energy_renewable.clothes_drying,Clothes Drying,525
+per,refrigerator,airtightness_erv,kWh,267.18,primary_energy_renewable.refrigerator,Refrigerator,526
+per,cooking,airtightness_erv,kWh,471.881493095,primary_energy_renewable.cooking,Cooking,527
+per,phi_lighting,airtightness_erv,kWh,228.315141619,primary_energy_renewable.phi_lighting,PHI Lighting,528
+per,phi_consumer_elec,airtightness_erv,kWh,711.123040838,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,529
+per,phi_small_appliances,airtightness_erv,kWh,77.2873009972,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,530
+per,phius_int_lighting,airtightness_erv,kWh,0,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,531
+per,phius_ext_lighting,airtightness_erv,kWh,0,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,532
+per,phius_mel,airtightness_erv,kWh,0,primary_energy_renewable.phius_mel,Phius MEL,533
+per,aux_elec,airtightness_erv,kWh,0,primary_energy_renewable.aux_elec,Aux Elec,534
+per,solar_pv,airtightness_erv,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
+co2e,heating,airtightness_erv,tonsCO2e,1.40554777582,co2e.heating,Heating,502
+co2e,cooling,airtightness_erv,tonsCO2e,0.6543487768,co2e.cooling,Cooling,503
+co2e,dhw,airtightness_erv,tonsCO2e,1.07999606045,co2e.dhw,DHW,504
+co2e,dishwashing,airtightness_erv,tonsCO2e,0.0559109518913,co2e.dishwashing,Dishwashing,505
+co2e,clothes_washing,airtightness_erv,tonsCO2e,0.0425576253036,co2e.clothes_washing,Clothes Washing,506
+co2e,clothes_drying,airtightness_erv,tonsCO2e,0.0861017734679,co2e.clothes_drying,Clothes Drying,507
+co2e,refrigerator,airtightness_erv,tonsCO2e,0.064090817784,co2e.refrigerator,Refrigerator,508
+co2e,cooking,airtightness_erv,tonsCO2e,0.113194366306,co2e.cooking,Cooking,509
+co2e,phi_lighting,airtightness_erv,tonsCO2e,0.0547679621934,co2e.phi_lighting,PHI Lighting,510
+co2e,phi_consumer_elec,airtightness_erv,tonsCO2e,0.170583341689,co2e.phi_consumer_elec,PHI Consumer Elec.,511
+co2e,phi_small_appliances,airtightness_erv,tonsCO2e,0.0185395850185,co2e.phi_small_appliances,PHI Small Appliances,512
+co2e,phius_int_lighting,airtightness_erv,tonsCO2e,0,co2e.phius_int_lighting,Phius Int. Lighting,513
+co2e,phius_ext_lighting,airtightness_erv,tonsCO2e,0,co2e.phius_ext_lighting,Phius Ext. Lighting,514
+co2e,phius_mel,airtightness_erv,tonsCO2e,0,co2e.phius_mel,Phius MEL,515
+co2e,aux_elec,airtightness_erv,tonsCO2e,0,co2e.aux_elec,Aux Elec,516
+co2e,ipcc_limit,airtightness_erv,tonsCO2e,3.14587662063,co2e.ipcc_limit,IPCC Limit,517
+phius_net_source_energy,total,airtightness_erv,kWh,30826.8531458,primary_energy.*,Primary Energy total,
+phius_net_source_energy,limit,airtightness_erv,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+site_energy,heating,ph_windows,kWh,3470.41633029,site_energy.heating,Heating,423
+site_energy,cooling,ph_windows,kWh,2110.18250012,site_energy.cooling,Cooling,424
+site_energy,dhw,ph_windows,kWh,5840.90910478,site_energy.dhw,DHW,425
+site_energy,dishwashing,ph_windows,kWh,194.233337458,site_energy.dishwashing,Dishwashing,426
+site_energy,clothes_washing,ph_windows,kWh,147.844193622,site_energy.clothes_washing,Clothes Washing,427
+site_energy,clothes_drying,ph_windows,kWh,299.115544558,site_energy.clothes_drying,Clothes Drying,428
+site_energy,refrigerator,ph_windows,kWh,222.65,site_energy.refrigerator,Refrigerator,429
+site_energy,cooking,ph_windows,kWh,393.234577579,site_energy.cooking,Cooking,430
+site_energy,phi_lighting,ph_windows,kWh,190.262618016,site_energy.phi_lighting,PHI Lighting,431
+site_energy,phi_consumer_elec,ph_windows,kWh,592.602534032,site_energy.phi_consumer_elec,PHI Consumer Elec.,432
+site_energy,phi_small_appliances,ph_windows,kWh,64.4060841644,site_energy.phi_small_appliances,PHI Small Appliances,433
+site_energy,phius_int_lighting,ph_windows,kWh,0,site_energy.phius_int_lighting,Phius Int. Lighting,434
+site_energy,phius_ext_lighting,ph_windows,kWh,0,site_energy.phius_ext_lighting,Phius Ext. Lighting,435
+site_energy,phius_mel,ph_windows,kWh,0,site_energy.phius_mel,Phius MEL,436
+site_energy,aux_elec,ph_windows,kWh,0,site_energy.aux_elec,Aux Elec,437
+site_energy,solar_pv,ph_windows,kWh,0,site_energy.solar_pv,Solar PV,438
+primary_energy,heating,ph_windows,kWh,9023.08245876,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,ph_windows,kWh,9023.08245876,primary_energy.heating,Heating,441
+primary_energy,cooling,ph_windows,kWh,5486.47450031,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,ph_windows,kWh,5486.47450031,primary_energy.cooling,Cooling,442
+primary_energy,dhw,ph_windows,kWh,6766.74491151,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,ph_windows,kWh,6766.74491151,primary_energy.dhw,DHW,443
+primary_energy,dishwashing,ph_windows,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+phius_net_source_energy,dishwashing,ph_windows,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+primary_energy,clothes_washing,ph_windows,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+phius_net_source_energy,clothes_washing,ph_windows,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+primary_energy,clothes_drying,ph_windows,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+phius_net_source_energy,clothes_drying,ph_windows,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+primary_energy,refrigerator,ph_windows,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+phius_net_source_energy,refrigerator,ph_windows,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+primary_energy,cooking,ph_windows,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+phius_net_source_energy,cooking,ph_windows,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+primary_energy,phi_lighting,ph_windows,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+phius_net_source_energy,phi_lighting,ph_windows,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+primary_energy,phi_consumer_elec,ph_windows,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+phius_net_source_energy,phi_consumer_elec,ph_windows,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+primary_energy,phi_small_appliances,ph_windows,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+phius_net_source_energy,phi_small_appliances,ph_windows,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+primary_energy,phius_int_lighting,ph_windows,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+phius_net_source_energy,phius_int_lighting,ph_windows,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+primary_energy,phius_ext_lighting,ph_windows,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+phius_net_source_energy,phius_ext_lighting,ph_windows,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+primary_energy,phius_mel,ph_windows,kWh,0,primary_energy.phius_mel,Phius MEL,454
+phius_net_source_energy,phius_mel,ph_windows,kWh,0,primary_energy.phius_mel,Phius MEL,454
+primary_energy,aux_elec,ph_windows,kWh,0,primary_energy.aux_elec,Aux Elec,455
+phius_net_source_energy,aux_elec,ph_windows,kWh,0,primary_energy.aux_elec,Aux Elec,455
+primary_energy,solar_pv,ph_windows,kWh,0,primary_energy.solar_pv,Solar PV,456
+phius_net_source_energy,solar_pv,ph_windows,kWh,0,primary_energy.solar_pv,Solar PV,456
+per,heating,ph_windows,kWh,5205.62449544,primary_energy_renewable.heating,Heating,520
+per,cooling,ph_windows,kWh,3373.77233525,primary_energy_renewable.cooling,Cooling,521
+per,dhw,ph_windows,kWh,10084.8929749,primary_energy_renewable.dhw,DHW,522
+per,dishwashing,ph_windows,kWh,233.08000495,primary_energy_renewable.dishwashing,Dishwashing,523
+per,clothes_washing,ph_windows,kWh,177.413032347,primary_energy_renewable.clothes_washing,Clothes Washing,524
+per,clothes_drying,ph_windows,kWh,358.93865347,primary_energy_renewable.clothes_drying,Clothes Drying,525
+per,refrigerator,ph_windows,kWh,267.18,primary_energy_renewable.refrigerator,Refrigerator,526
+per,cooking,ph_windows,kWh,471.881493095,primary_energy_renewable.cooking,Cooking,527
+per,phi_lighting,ph_windows,kWh,228.315141619,primary_energy_renewable.phi_lighting,PHI Lighting,528
+per,phi_consumer_elec,ph_windows,kWh,711.123040838,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,529
+per,phi_small_appliances,ph_windows,kWh,77.2873009972,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,530
+per,phius_int_lighting,ph_windows,kWh,0,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,531
+per,phius_ext_lighting,ph_windows,kWh,0,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,532
+per,phius_mel,ph_windows,kWh,0,primary_energy_renewable.phius_mel,Phius MEL,533
+per,aux_elec,ph_windows,kWh,0,primary_energy_renewable.aux_elec,Aux Elec,534
+per,solar_pv,ph_windows,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
+co2e,heating,ph_windows,tonsCO2e,0.998975165773,co2e.heating,Heating,502
+co2e,cooling,ph_windows,tonsCO2e,0.607425655091,co2e.cooling,Cooling,503
+co2e,dhw,ph_windows,tonsCO2e,1.08277745151,co2e.dhw,DHW,504
+co2e,dishwashing,ph_windows,tonsCO2e,0.0559109518913,co2e.dishwashing,Dishwashing,505
+co2e,clothes_washing,ph_windows,tonsCO2e,0.0425576253036,co2e.clothes_washing,Clothes Washing,506
+co2e,clothes_drying,ph_windows,tonsCO2e,0.0861017734679,co2e.clothes_drying,Clothes Drying,507
+co2e,refrigerator,ph_windows,tonsCO2e,0.064090817784,co2e.refrigerator,Refrigerator,508
+co2e,cooking,ph_windows,tonsCO2e,0.113194366306,co2e.cooking,Cooking,509
+co2e,phi_lighting,ph_windows,tonsCO2e,0.0547679621934,co2e.phi_lighting,PHI Lighting,510
+co2e,phi_consumer_elec,ph_windows,tonsCO2e,0.170583341689,co2e.phi_consumer_elec,PHI Consumer Elec.,511
+co2e,phi_small_appliances,ph_windows,tonsCO2e,0.0185395850185,co2e.phi_small_appliances,PHI Small Appliances,512
+co2e,phius_int_lighting,ph_windows,tonsCO2e,0,co2e.phius_int_lighting,Phius Int. Lighting,513
+co2e,phius_ext_lighting,ph_windows,tonsCO2e,0,co2e.phius_ext_lighting,Phius Ext. Lighting,514
+co2e,phius_mel,ph_windows,tonsCO2e,0,co2e.phius_mel,Phius MEL,515
+co2e,aux_elec,ph_windows,tonsCO2e,0,co2e.aux_elec,Aux Elec,516
+co2e,ipcc_limit,ph_windows,tonsCO2e,3.14587662063,co2e.ipcc_limit,IPCC Limit,517
+phius_net_source_energy,total,ph_windows,kWh,26747.6089831,primary_energy.*,Primary Energy total,
+phius_net_source_energy,limit,ph_windows,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+site_energy,heating,smartrock_walls,kWh,3225.62307651,site_energy.heating,Heating,423
+site_energy,cooling,smartrock_walls,kWh,2090.01482368,site_energy.cooling,Cooling,424
+site_energy,dhw,smartrock_walls,kWh,5845.40627074,site_energy.dhw,DHW,425
+site_energy,dishwashing,smartrock_walls,kWh,194.233337458,site_energy.dishwashing,Dishwashing,426
+site_energy,clothes_washing,smartrock_walls,kWh,147.844193622,site_energy.clothes_washing,Clothes Washing,427
+site_energy,clothes_drying,smartrock_walls,kWh,299.115544558,site_energy.clothes_drying,Clothes Drying,428
+site_energy,refrigerator,smartrock_walls,kWh,222.65,site_energy.refrigerator,Refrigerator,429
+site_energy,cooking,smartrock_walls,kWh,393.234577579,site_energy.cooking,Cooking,430
+site_energy,phi_lighting,smartrock_walls,kWh,190.262618016,site_energy.phi_lighting,PHI Lighting,431
+site_energy,phi_consumer_elec,smartrock_walls,kWh,592.602534032,site_energy.phi_consumer_elec,PHI Consumer Elec.,432
+site_energy,phi_small_appliances,smartrock_walls,kWh,64.4060841644,site_energy.phi_small_appliances,PHI Small Appliances,433
+site_energy,phius_int_lighting,smartrock_walls,kWh,0,site_energy.phius_int_lighting,Phius Int. Lighting,434
+site_energy,phius_ext_lighting,smartrock_walls,kWh,0,site_energy.phius_ext_lighting,Phius Ext. Lighting,435
+site_energy,phius_mel,smartrock_walls,kWh,0,site_energy.phius_mel,Phius MEL,436
+site_energy,aux_elec,smartrock_walls,kWh,0,site_energy.aux_elec,Aux Elec,437
+site_energy,solar_pv,smartrock_walls,kWh,0,site_energy.solar_pv,Solar PV,438
+primary_energy,heating,smartrock_walls,kWh,8386.61999894,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,smartrock_walls,kWh,8386.61999894,primary_energy.heating,Heating,441
+primary_energy,cooling,smartrock_walls,kWh,5434.03854156,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,smartrock_walls,kWh,5434.03854156,primary_energy.cooling,Cooling,442
+primary_energy,dhw,smartrock_walls,kWh,6771.69179407,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,smartrock_walls,kWh,6771.69179407,primary_energy.dhw,DHW,443
+primary_energy,dishwashing,smartrock_walls,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+phius_net_source_energy,dishwashing,smartrock_walls,kWh,505.006677391,primary_energy.dishwashing,Dishwashing,444
+primary_energy,clothes_washing,smartrock_walls,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+phius_net_source_energy,clothes_washing,smartrock_walls,kWh,384.394903417,primary_energy.clothes_washing,Clothes Washing,445
+primary_energy,clothes_drying,smartrock_walls,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+phius_net_source_energy,clothes_drying,smartrock_walls,kWh,777.700415851,primary_energy.clothes_drying,Clothes Drying,446
+primary_energy,refrigerator,smartrock_walls,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+phius_net_source_energy,refrigerator,smartrock_walls,kWh,578.89,primary_energy.refrigerator,Refrigerator,447
+primary_energy,cooking,smartrock_walls,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+phius_net_source_energy,cooking,smartrock_walls,kWh,1022.40990171,primary_energy.cooking,Cooking,448
+primary_energy,phi_lighting,smartrock_walls,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+phius_net_source_energy,phi_lighting,smartrock_walls,kWh,494.682806841,primary_energy.phi_lighting,PHI Lighting,449
+primary_energy,phi_consumer_elec,smartrock_walls,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+phius_net_source_energy,phi_consumer_elec,smartrock_walls,kWh,1540.76658848,primary_energy.phi_consumer_elec,PHI Consumer Elec.,450
+primary_energy,phi_small_appliances,smartrock_walls,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+phius_net_source_energy,phi_small_appliances,smartrock_walls,kWh,167.455818827,primary_energy.phi_small_appliances,PHI Small Appliances,451
+primary_energy,phius_int_lighting,smartrock_walls,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+phius_net_source_energy,phius_int_lighting,smartrock_walls,kWh,0,primary_energy.phius_int_lighting,Phius Int. Lighting,452
+primary_energy,phius_ext_lighting,smartrock_walls,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+phius_net_source_energy,phius_ext_lighting,smartrock_walls,kWh,0,primary_energy.phius_ext_lighting,Phius Ext. Lighting,453
+primary_energy,phius_mel,smartrock_walls,kWh,0,primary_energy.phius_mel,Phius MEL,454
+phius_net_source_energy,phius_mel,smartrock_walls,kWh,0,primary_energy.phius_mel,Phius MEL,454
+primary_energy,aux_elec,smartrock_walls,kWh,0,primary_energy.aux_elec,Aux Elec,455
+phius_net_source_energy,aux_elec,smartrock_walls,kWh,0,primary_energy.aux_elec,Aux Elec,455
+primary_energy,solar_pv,smartrock_walls,kWh,0,primary_energy.solar_pv,Solar PV,456
+phius_net_source_energy,solar_pv,smartrock_walls,kWh,0,primary_energy.solar_pv,Solar PV,456
+per,heating,smartrock_walls,kWh,4838.43461477,primary_energy_renewable.heating,Heating,520
+per,cooling,smartrock_walls,kWh,3338.83323412,primary_energy_renewable.cooling,Cooling,521
+per,dhw,smartrock_walls,kWh,10092.7630153,primary_energy_renewable.dhw,DHW,522
+per,dishwashing,smartrock_walls,kWh,233.08000495,primary_energy_renewable.dishwashing,Dishwashing,523
+per,clothes_washing,smartrock_walls,kWh,177.413032347,primary_energy_renewable.clothes_washing,Clothes Washing,524
+per,clothes_drying,smartrock_walls,kWh,358.93865347,primary_energy_renewable.clothes_drying,Clothes Drying,525
+per,refrigerator,smartrock_walls,kWh,267.18,primary_energy_renewable.refrigerator,Refrigerator,526
+per,cooking,smartrock_walls,kWh,471.881493095,primary_energy_renewable.cooking,Cooking,527
+per,phi_lighting,smartrock_walls,kWh,228.315141619,primary_energy_renewable.phi_lighting,PHI Lighting,528
+per,phi_consumer_elec,smartrock_walls,kWh,711.123040838,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,529
+per,phi_small_appliances,smartrock_walls,kWh,77.2873009972,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,530
+per,phius_int_lighting,smartrock_walls,kWh,0,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,531
+per,phius_ext_lighting,smartrock_walls,kWh,0,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,532
+per,phius_mel,smartrock_walls,kWh,0,primary_energy_renewable.phius_mel,Phius MEL,533
+per,aux_elec,smartrock_walls,kWh,0,primary_energy_renewable.aux_elec,Aux Elec,534
+per,solar_pv,smartrock_walls,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
+co2e,heating,smartrock_walls,tonsCO2e,0.928510311416,co2e.heating,Heating,502
+co2e,cooling,smartrock_walls,tonsCO2e,0.601620297463,co2e.cooling,Cooling,503
+co2e,dhw,smartrock_walls,tonsCO2e,1.0835924226,co2e.dhw,DHW,504
+co2e,dishwashing,smartrock_walls,tonsCO2e,0.0559109518913,co2e.dishwashing,Dishwashing,505
+co2e,clothes_washing,smartrock_walls,tonsCO2e,0.0425576253036,co2e.clothes_washing,Clothes Washing,506
+co2e,clothes_drying,smartrock_walls,tonsCO2e,0.0861017734679,co2e.clothes_drying,Clothes Drying,507
+co2e,refrigerator,smartrock_walls,tonsCO2e,0.064090817784,co2e.refrigerator,Refrigerator,508
+co2e,cooking,smartrock_walls,tonsCO2e,0.113194366306,co2e.cooking,Cooking,509
+co2e,phi_lighting,smartrock_walls,tonsCO2e,0.0547679621934,co2e.phi_lighting,PHI Lighting,510
+co2e,phi_consumer_elec,smartrock_walls,tonsCO2e,0.170583341689,co2e.phi_consumer_elec,PHI Consumer Elec.,511
+co2e,phi_small_appliances,smartrock_walls,tonsCO2e,0.0185395850185,co2e.phi_small_appliances,PHI Small Appliances,512
+co2e,phius_int_lighting,smartrock_walls,tonsCO2e,0,co2e.phius_int_lighting,Phius Int. Lighting,513
+co2e,phius_ext_lighting,smartrock_walls,tonsCO2e,0,co2e.phius_ext_lighting,Phius Ext. Lighting,514
+co2e,phius_mel,smartrock_walls,tonsCO2e,0,co2e.phius_mel,Phius MEL,515
+co2e,aux_elec,smartrock_walls,tonsCO2e,0,co2e.aux_elec,Aux Elec,516
+co2e,ipcc_limit,smartrock_walls,tonsCO2e,3.14587662063,co2e.ipcc_limit,IPCC Limit,517
+phius_net_source_energy,total,smartrock_walls,kWh,26063.6574471,primary_energy.*,Primary Energy total,
+phius_net_source_energy,limit,smartrock_walls,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371

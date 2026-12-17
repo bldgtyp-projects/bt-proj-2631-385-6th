@@ -1,23 +1,20 @@
 ---
 kicker: "03"
 title: "Ventilation System Balancing"
-dek: "Document the selected H/ERV basis and commissioning expectations."
+dek: "Recommended ERV selection, controls, and post-installation balancing."
 ---
 
-For this building, we recommend that each unit have its own high-performance H/ERV with better than 75% heat recovery.
-The Zehnder America ComfoAir Q600 ERV would be a good selection and provide excellent indoor air quality while
-minimizing energy consumption and occupant comfort issues. These units are outfitted with excellent air filtration, MERV
-13 by default, which will be critical to ensuring clean and healthy indoor air.
+To meet EnerPHit's mandatory **≥ 75% whole-system heat recovery** (including cold-air duct losses), we modeled a **Zehnder America ComfoAir Q600 ERV** (PHI certificate 1008vs03: 88% certified unit heat recovery, 73% moisture recovery, 0.26 Wh/m³, yielding 83.7% effective whole-system heat recovery after duct losses). It recovers both heat and moisture to keep winter air comfortable while filtering incoming outdoor air—confirm that MERV 13 (ISO ePM1) filtration is specified on the outdoor-air intake.
 
-The values used in this analysis are assumed only. Zehnder America should be retained to fully design, specify, 
-and balance the system after installation. This is critical for
-proper operation and required for all high-performance buildings. The balancing service will normally come standard with Zehnder
-America packages, but this should be verified in this case.
+Two details keep the unit operating within its certified PHI performance:
+- **Humidity-based airflow control:** Because certified moisture recovery exceeds 60% (73%), PHI requires indoor/extract-air humidity-based airflow control—confirm the required extract-air humidity sensor is included in the specification and drawings. (The modeled average airflow of 171 cfm / 290 m³/h clears PHI's sensor-control floor of 109 cfm / 185 m³/h.)
+- **Certified airflow & static pressure range:** Keep operating airflows within the certified **41–271 cfm (70–460 m³/h)** range and duct pressure losses within **100 Pa available external static pressure**. Note that a +30% boost above the modeled 222 cfm (377 m³/h) high setting would reach 289 cfm (490 m³/h), exceeding the unit's certified ceiling—verify final high/boost setpoints during duct design.
+
+Because these modeled values are design-phase assumptions, we recommend engaging Zehnder America (or a qualified ventilation designer) early to finalize duct sizing, verify static pressure, and **test and balance every supply and exhaust grille** before move-in. Balancing often comes standard with Zehnder packages, though it should be confirmed in the contract.
 
 #### System balancing
 
-Prior to occupancy, the fresh-air system should be tested and balanced to ensure good air mixing and adequate supply to
-all living spaces. The HRV vendor should provide this balancing as part of their services.
+Before occupancy, every supply and extract grille should be tested and balanced to confirm quiet, draft-free airflow and keep total outdoor-air supply and exhaust within 10%. The ERV vendor or commissioning agent should provide a signed commissioning report, and the final energy model should be updated to match the commissioned standard flow rates.
 
 <figure class="btwr-section-hero">
   <img

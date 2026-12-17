@@ -1,0 +1,886 @@
+section,field_id,phpp_label,variant_id,variant_name,datatype,units,value,excel_row
+geometry,geometry.tfa,TFA,code_min,Code Min,TFA,m2,246.943896631,316
+geometry,geometry.tfa,TFA,ph_assemblies,PH Assemblies,TFA,m2,246.943896631,316
+geometry,geometry.tfa,TFA,airtightness_erv,Airtightness + ERV,TFA,m2,246.943896631,316
+geometry,geometry.tfa,TFA,ph_windows,PH Windows,TFA,m2,246.943896631,316
+geometry,geometry.tfa,TFA,smartrock_walls,Smartrock Walls,TFA,m2,246.943896631,316
+geometry,geometry.vv,VV,code_min,Code Min,VV,m3,617.359741578,317
+geometry,geometry.vv,VV,ph_assemblies,PH Assemblies,VV,m3,617.359741578,317
+geometry,geometry.vv,VV,airtightness_erv,Airtightness + ERV,VV,m3,617.359741578,317
+geometry,geometry.vv,VV,ph_windows,PH Windows,VV,m3,617.359741578,317
+geometry,geometry.vv,VV,smartrock_walls,Smartrock Walls,VV,m3,617.359741578,317
+geometry,geometry.vn50,Vn50,code_min,Code Min,Vn50,m3,648.77003084,318
+geometry,geometry.vn50,Vn50,ph_assemblies,PH Assemblies,Vn50,m3,648.77003084,318
+geometry,geometry.vn50,Vn50,airtightness_erv,Airtightness + ERV,Vn50,m3,648.77003084,318
+geometry,geometry.vn50,Vn50,ph_windows,PH Windows,Vn50,m3,648.77003084,318
+geometry,geometry.vn50,Vn50,smartrock_walls,Smartrock Walls,Vn50,m3,648.77003084,318
+geometry,geometry.building_envelope_area,Building Envelope Area,code_min,Code Min,Building Envelope Area,m2,694.357835113,319
+geometry,geometry.building_envelope_area,Building Envelope Area,ph_assemblies,PH Assemblies,Building Envelope Area,m2,694.357835113,319
+geometry,geometry.building_envelope_area,Building Envelope Area,airtightness_erv,Airtightness + ERV,Building Envelope Area,m2,694.357835113,319
+geometry,geometry.building_envelope_area,Building Envelope Area,ph_windows,PH Windows,Building Envelope Area,m2,694.357835113,319
+geometry,geometry.building_envelope_area,Building Envelope Area,smartrock_walls,Smartrock Walls,Building Envelope Area,m2,694.357835113,319
+geometry,geometry.gross_volume,Gross Volume,code_min,Code Min,Gross Volume,m3,843.401040092,320
+geometry,geometry.gross_volume,Gross Volume,ph_assemblies,PH Assemblies,Gross Volume,m3,843.401040092,320
+geometry,geometry.gross_volume,Gross Volume,airtightness_erv,Airtightness + ERV,Gross Volume,m3,843.401040092,320
+geometry,geometry.gross_volume,Gross Volume,ph_windows,PH Windows,Gross Volume,m3,843.401040092,320
+geometry,geometry.gross_volume,Gross Volume,smartrock_walls,Smartrock Walls,Gross Volume,m3,843.401040092,320
+geometry,geometry.window_area_north,Window Area (North),code_min,Code Min,Window Area (North),m2,1.22157089282,321
+geometry,geometry.window_area_north,Window Area (North),ph_assemblies,PH Assemblies,Window Area (North),m2,1.22157089282,321
+geometry,geometry.window_area_north,Window Area (North),airtightness_erv,Airtightness + ERV,Window Area (North),m2,1.22157089282,321
+geometry,geometry.window_area_north,Window Area (North),ph_windows,PH Windows,Window Area (North),m2,1.22157089282,321
+geometry,geometry.window_area_north,Window Area (North),smartrock_walls,Smartrock Walls,Window Area (North),m2,1.22157089282,321
+geometry,geometry.window_area_east,Window Area (East),code_min,Code Min,Window Area (East),m2,20.5567692151,322
+geometry,geometry.window_area_east,Window Area (East),ph_assemblies,PH Assemblies,Window Area (East),m2,20.5567692151,322
+geometry,geometry.window_area_east,Window Area (East),airtightness_erv,Airtightness + ERV,Window Area (East),m2,20.5567692151,322
+geometry,geometry.window_area_east,Window Area (East),ph_windows,PH Windows,Window Area (East),m2,20.5567692151,322
+geometry,geometry.window_area_east,Window Area (East),smartrock_walls,Smartrock Walls,Window Area (East),m2,20.5567692151,322
+geometry,geometry.window_area_south,Window Area (South),code_min,Code Min,Window Area (South),m2,31.5556237865,323
+geometry,geometry.window_area_south,Window Area (South),ph_assemblies,PH Assemblies,Window Area (South),m2,31.5556237865,323
+geometry,geometry.window_area_south,Window Area (South),airtightness_erv,Airtightness + ERV,Window Area (South),m2,31.5556237865,323
+geometry,geometry.window_area_south,Window Area (South),ph_windows,PH Windows,Window Area (South),m2,31.5556237865,323
+geometry,geometry.window_area_south,Window Area (South),smartrock_walls,Smartrock Walls,Window Area (South),m2,31.5556237865,323
+geometry,geometry.window_area_west,Window Area (West),code_min,Code Min,Window Area (West),m2,16.6799003386,324
+geometry,geometry.window_area_west,Window Area (West),ph_assemblies,PH Assemblies,Window Area (West),m2,16.6799003386,324
+geometry,geometry.window_area_west,Window Area (West),airtightness_erv,Airtightness + ERV,Window Area (West),m2,16.6799003386,324
+geometry,geometry.window_area_west,Window Area (West),ph_windows,PH Windows,Window Area (West),m2,16.6799003386,324
+geometry,geometry.window_area_west,Window Area (West),smartrock_walls,Smartrock Walls,Window Area (West),m2,16.6799003386,324
+geometry,geometry.window_area_horiz,Window Area (Horiz),code_min,Code Min,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),ph_assemblies,PH Assemblies,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),airtightness_erv,Airtightness + ERV,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),ph_windows,PH Windows,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),smartrock_walls,Smartrock Walls,Window Area (Horiz),m2,0,325
+envelope,envelope.floor_bg,Ext Wall,code_min,Code Min,Ext Wall,hr-ft2-F/Btu,16.9,328
+envelope,envelope.floor_bg,Ext Wall,ph_assemblies,PH Assemblies,Ext Wall,hr-ft2-F/Btu,18.4,328
+envelope,envelope.floor_bg,Ext Wall,airtightness_erv,Airtightness + ERV,Ext Wall,hr-ft2-F/Btu,18.4,328
+envelope,envelope.floor_bg,Ext Wall,ph_windows,PH Windows,Ext Wall,hr-ft2-F/Btu,18.4,328
+envelope,envelope.floor_bg,Ext Wall,smartrock_walls,Smartrock Walls,Ext Wall,hr-ft2-F/Btu,20.8,328
+envelope,envelope.wall_bg,Ext Roof,code_min,Code Min,Ext Roof,hr-ft2-F/Btu,30.5,329
+envelope,envelope.wall_bg,Ext Roof,ph_assemblies,PH Assemblies,Ext Roof,hr-ft2-F/Btu,47.5,329
+envelope,envelope.wall_bg,Ext Roof,airtightness_erv,Airtightness + ERV,Ext Roof,hr-ft2-F/Btu,47.5,329
+envelope,envelope.wall_bg,Ext Roof,ph_windows,PH Windows,Ext Roof,hr-ft2-F/Btu,47.5,329
+envelope,envelope.wall_bg,Ext Roof,smartrock_walls,Smartrock Walls,Ext Roof,hr-ft2-F/Btu,47.5,329
+envelope,envelope.party_wall,Below Grade Wall,code_min,Code Min,Below Grade Wall,hr-ft2-F/Btu,19.3,330
+envelope,envelope.party_wall,Below Grade Wall,ph_assemblies,PH Assemblies,Below Grade Wall,hr-ft2-F/Btu,18.1,330
+envelope,envelope.party_wall,Below Grade Wall,airtightness_erv,Airtightness + ERV,Below Grade Wall,hr-ft2-F/Btu,18.1,330
+envelope,envelope.party_wall,Below Grade Wall,ph_windows,PH Windows,Below Grade Wall,hr-ft2-F/Btu,18.1,330
+envelope,envelope.party_wall,Below Grade Wall,smartrock_walls,Smartrock Walls,Below Grade Wall,hr-ft2-F/Btu,20.8,330
+envelope,envelope.wall_ag,Below Grade Floor,code_min,Code Min,Below Grade Floor,hr-ft2-F/Btu,10,331
+envelope,envelope.wall_ag,Below Grade Floor,ph_assemblies,PH Assemblies,Below Grade Floor,hr-ft2-F/Btu,21.2,331
+envelope,envelope.wall_ag,Below Grade Floor,airtightness_erv,Airtightness + ERV,Below Grade Floor,hr-ft2-F/Btu,21.2,331
+envelope,envelope.wall_ag,Below Grade Floor,ph_windows,PH Windows,Below Grade Floor,hr-ft2-F/Btu,21.2,331
+envelope,envelope.wall_ag,Below Grade Floor,smartrock_walls,Smartrock Walls,Below Grade Floor,hr-ft2-F/Btu,21.2,331
+envelope,envelope.roof,Ext Floor,code_min,Code Min,Ext Floor,hr-ft2-F/Btu,29.1,332
+envelope,envelope.roof,Ext Floor,ph_assemblies,PH Assemblies,Ext Floor,hr-ft2-F/Btu,29.1,332
+envelope,envelope.roof,Ext Floor,airtightness_erv,Airtightness + ERV,Ext Floor,hr-ft2-F/Btu,29.1,332
+envelope,envelope.roof,Ext Floor,ph_windows,PH Windows,Ext Floor,hr-ft2-F/Btu,29.1,332
+envelope,envelope.roof,Ext Floor,smartrock_walls,Smartrock Walls,Ext Floor,hr-ft2-F/Btu,29.1,332
+envelope,envelope.assembly_06,New Wall,code_min,Code Min,New Wall,hr-ft2-F/Btu,16.9,333
+envelope,envelope.assembly_06,New Wall,ph_assemblies,PH Assemblies,New Wall,hr-ft2-F/Btu,38.5,333
+envelope,envelope.assembly_06,New Wall,airtightness_erv,Airtightness + ERV,New Wall,hr-ft2-F/Btu,38.5,333
+envelope,envelope.assembly_06,New Wall,ph_windows,PH Windows,New Wall,hr-ft2-F/Btu,38.5,333
+envelope,envelope.assembly_06,New Wall,smartrock_walls,Smartrock Walls,New Wall,hr-ft2-F/Btu,40.8,333
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),code_min,Code Min,Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),ph_assemblies,PH Assemblies,Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),airtightness_erv,Airtightness + ERV,Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),ph_windows,PH Windows,Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),smartrock_walls,Smartrock Walls,Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),code_min,Code Min,Volumetric Air Leakage Rate (n50),ACH@50,3,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),ph_assemblies,PH Assemblies,Volumetric Air Leakage Rate (n50),ACH@50,3,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),airtightness_erv,Airtightness + ERV,Volumetric Air Leakage Rate (n50),ACH@50,1,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),ph_windows,PH Windows,Volumetric Air Leakage Rate (n50),ACH@50,1,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),smartrock_walls,Smartrock Walls,Volumetric Air Leakage Rate (n50),ACH@50,1,344
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),code_min,Code Min,Envelope Air Leakage Rate (q50),m3/hr-m2,2.80303612071,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),ph_assemblies,PH Assemblies,Envelope Air Leakage Rate (q50),m3/hr-m2,2.80303612071,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),airtightness_erv,Airtightness + ERV,Envelope Air Leakage Rate (q50),m3/hr-m2,0.934345373571,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),ph_windows,PH Windows,Envelope Air Leakage Rate (q50),m3/hr-m2,0.934345373571,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),smartrock_walls,Smartrock Walls,Envelope Air Leakage Rate (q50),m3/hr-m2,0.934345373571,345
+envelope,envelope.window_u_value,Window U-value,code_min,Code Min,Window U-value (Installed),Btu/hr-ft2-F,0.291182170388,346
+envelope,envelope.window_u_value,Window U-value,ph_assemblies,PH Assemblies,Window U-value (Installed),Btu/hr-ft2-F,0.291182170388,346
+envelope,envelope.window_u_value,Window U-value,airtightness_erv,Airtightness + ERV,Window U-value (Installed),Btu/hr-ft2-F,0.291182170388,346
+envelope,envelope.window_u_value,Window U-value,ph_windows,PH Windows,Window U-value (Installed),Btu/hr-ft2-F,0.152192254273,346
+envelope,envelope.window_u_value,Window U-value,smartrock_walls,Smartrock Walls,Window U-value (Installed),Btu/hr-ft2-F,0.152192254273,346
+envelope,envelope.window_shgc,Window SHGC,code_min,Code Min,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,ph_assemblies,PH Assemblies,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,airtightness_erv,Airtightness + ERV,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,ph_windows,PH Windows,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,smartrock_walls,Smartrock Walls,Window SHGC,-,0.4,347
+systems,systems.ventilation_system,Ventilation System,code_min,Code Min,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,ph_assemblies,PH Assemblies,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,airtightness_erv,Airtightness + ERV,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,ph_windows,PH Windows,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,smartrock_walls,Smartrock Walls,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,code_min,Code Min,Ventilation Unit HR Efficiency,%,0.571918131874,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,ph_assemblies,PH Assemblies,Ventilation Unit HR Efficiency,%,0.571918131874,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,airtightness_erv,Airtightness + ERV,Ventilation Unit HR Efficiency,%,0.836954087818,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,ph_windows,PH Windows,Ventilation Unit HR Efficiency,%,0.836954087818,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,smartrock_walls,Smartrock Walls,Ventilation Unit HR Efficiency,%,0.836954087818,351
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,code_min,Code Min,Ventilation Unit ER Efficiency,%,0.3,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,ph_assemblies,PH Assemblies,Ventilation Unit ER Efficiency,%,0.3,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,airtightness_erv,Airtightness + ERV,Ventilation Unit ER Efficiency,%,0.73,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,ph_windows,PH Windows,Ventilation Unit ER Efficiency,%,0.73,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,smartrock_walls,Smartrock Walls,Ventilation Unit ER Efficiency,%,0.73,352
+systems,systems.system_hr_efficiency,System HR Efficiency,code_min,Code Min,System HR Efficiency,%,0.571918131874,353
+systems,systems.system_hr_efficiency,System HR Efficiency,ph_assemblies,PH Assemblies,System HR Efficiency,%,0.571918131874,353
+systems,systems.system_hr_efficiency,System HR Efficiency,airtightness_erv,Airtightness + ERV,System HR Efficiency,%,0.836954087818,353
+systems,systems.system_hr_efficiency,System HR Efficiency,ph_windows,PH Windows,System HR Efficiency,%,0.836954087818,353
+systems,systems.system_hr_efficiency,System HR Efficiency,smartrock_walls,Smartrock Walls,System HR Efficiency,%,0.836954087818,353
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),code_min,Code Min,Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),ph_assemblies,PH Assemblies,Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),airtightness_erv,Airtightness + ERV,Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),ph_windows,PH Windows,Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),smartrock_walls,Smartrock Walls,Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,code_min,Code Min,Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,ph_assemblies,PH Assemblies,Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,airtightness_erv,Airtightness + ERV,Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,ph_windows,PH Windows,Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,smartrock_walls,Smartrock Walls,Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.heating_system,Heating System,code_min,Code Min,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,ph_assemblies,PH Assemblies,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,airtightness_erv,Airtightness + ERV,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,ph_windows,PH Windows,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,smartrock_walls,Smartrock Walls,Heating System,,Heat pump(s),356
+systems,systems.cooling_system,Cooling System,code_min,Code Min,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,ph_assemblies,PH Assemblies,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,airtightness_erv,Airtightness + ERV,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,ph_windows,PH Windows,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,smartrock_walls,Smartrock Walls,Cooling System,,Elec. Heat Pump,357
+systems,systems.dhw_system,DHW System,code_min,Code Min,DHW System,,Condensing gas boiler,358
+systems,systems.dhw_system,DHW System,ph_assemblies,PH Assemblies,DHW System,,Condensing gas boiler,358
+systems,systems.dhw_system,DHW System,airtightness_erv,Airtightness + ERV,DHW System,,Condensing gas boiler,358
+systems,systems.dhw_system,DHW System,ph_windows,PH Windows,DHW System,,Condensing gas boiler,358
+systems,systems.dhw_system,DHW System,smartrock_walls,Smartrock Walls,DHW System,,Condensing gas boiler,358
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,code_min,Code Min,Heat Demand Limit,kWh/m2,0,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,ph_assemblies,PH Assemblies,Heat Demand Limit,kWh/m2,0,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,airtightness_erv,Airtightness + ERV,Heat Demand Limit,kWh/m2,0,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,ph_windows,PH Windows,Heat Demand Limit,kWh/m2,0,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,smartrock_walls,Smartrock Walls,Heat Demand Limit,kWh/m2,0,363
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,code_min,Code Min,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,ph_assemblies,PH Assemblies,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,airtightness_erv,Airtightness + ERV,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,ph_windows,PH Windows,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,smartrock_walls,Smartrock Walls,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,code_min,Code Min,Latent Cooling Demand Limit,kWh/m2,0,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,ph_assemblies,PH Assemblies,Latent Cooling Demand Limit,kWh/m2,0,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,airtightness_erv,Airtightness + ERV,Latent Cooling Demand Limit,kWh/m2,0,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,ph_windows,PH Windows,Latent Cooling Demand Limit,kWh/m2,0,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,smartrock_walls,Smartrock Walls,Latent Cooling Demand Limit,kWh/m2,0,365
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,code_min,Code Min,Total Cooling Demand Limit,kWh/m2,0,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,ph_assemblies,PH Assemblies,Total Cooling Demand Limit,kWh/m2,0,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,airtightness_erv,Airtightness + ERV,Total Cooling Demand Limit,kWh/m2,0,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,ph_windows,PH Windows,Total Cooling Demand Limit,kWh/m2,0,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,smartrock_walls,Smartrock Walls,Total Cooling Demand Limit,kWh/m2,0,366
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,code_min,Code Min,Peak Heat Load Limit,W/m2,0,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,ph_assemblies,PH Assemblies,Peak Heat Load Limit,W/m2,0,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,airtightness_erv,Airtightness + ERV,Peak Heat Load Limit,W/m2,0,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,ph_windows,PH Windows,Peak Heat Load Limit,W/m2,0,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,smartrock_walls,Smartrock Walls,Peak Heat Load Limit,W/m2,0,367
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,code_min,Code Min,Peak Cooling Load Limit,W/m2,8.8328553208,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,ph_assemblies,PH Assemblies,Peak Cooling Load Limit,W/m2,8.8328553208,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,airtightness_erv,Airtightness + ERV,Peak Cooling Load Limit,W/m2,8.8328553208,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,ph_windows,PH Windows,Peak Cooling Load Limit,W/m2,8.8328553208,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,smartrock_walls,Smartrock Walls,Peak Cooling Load Limit,W/m2,8.8328553208,368
+certification_limits,certification_limits.pe_limit,PE Limit,code_min,Code Min,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,ph_assemblies,PH Assemblies,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,airtightness_erv,Airtightness + ERV,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,ph_windows,PH Windows,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,smartrock_walls,Smartrock Walls,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.per_limit,PER Limit,code_min,Code Min,PER Limit,kWh/m2,158,370
+certification_limits,certification_limits.per_limit,PER Limit,ph_assemblies,PH Assemblies,PER Limit,kWh/m2,143,370
+certification_limits,certification_limits.per_limit,PER Limit,airtightness_erv,Airtightness + ERV,PER Limit,kWh/m2,120,370
+certification_limits,certification_limits.per_limit,PER Limit,ph_windows,PH Windows,PER Limit,kWh/m2,94,370
+certification_limits,certification_limits.per_limit,PER Limit,smartrock_walls,Smartrock Walls,PER Limit,kWh/m2,90,370
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,code_min,Code Min,PHIUS Net Source Energy Limit,kWh/m2,43.6318838921,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,ph_assemblies,PH Assemblies,PHIUS Net Source Energy Limit,kWh/m2,43.6318838921,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,airtightness_erv,Airtightness + ERV,PHIUS Net Source Energy Limit,kWh/m2,43.6318838921,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,ph_windows,PH Windows,PHIUS Net Source Energy Limit,kWh/m2,43.6318838921,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,smartrock_walls,Smartrock Walls,PHIUS Net Source Energy Limit,kWh/m2,43.6318838921,371
+heating_demand,heating_demand.walls_ag,Walls (AG),code_min,Code Min,Walls (AG),kWh,5218.99795147,376
+heating_demand,heating_demand.walls_ag,Walls (AG),ph_assemblies,PH Assemblies,Walls (AG),kWh,4560.51494196,376
+heating_demand,heating_demand.walls_ag,Walls (AG),airtightness_erv,Airtightness + ERV,Walls (AG),kWh,4592.56992857,376
+heating_demand,heating_demand.walls_ag,Walls (AG),ph_windows,PH Windows,Walls (AG),kWh,4629.42056453,376
+heating_demand,heating_demand.walls_ag,Walls (AG),smartrock_walls,Smartrock Walls,Walls (AG),kWh,4128.79400306,376
+heating_demand,heating_demand.walls_bg,Walls (BG),code_min,Code Min,Walls (BG),kWh,1305.55689174,377
+heating_demand,heating_demand.walls_bg,Walls (BG),ph_assemblies,PH Assemblies,Walls (BG),kWh,1516.82057755,377
+heating_demand,heating_demand.walls_bg,Walls (BG),airtightness_erv,Airtightness + ERV,Walls (BG),kWh,1528.18890566,377
+heating_demand,heating_demand.walls_bg,Walls (BG),ph_windows,PH Windows,Walls (BG),kWh,1543.79879435,377
+heating_demand,heating_demand.walls_bg,Walls (BG),smartrock_walls,Smartrock Walls,Walls (BG),kWh,1384.16354486,377
+heating_demand,heating_demand.roofs,Roofs,code_min,Code Min,Roofs,kWh,1733.75919346,378
+heating_demand,heating_demand.roofs,Roofs,ph_assemblies,PH Assemblies,Roofs,kWh,1117.03307293,378
+heating_demand,heating_demand.roofs,Roofs,airtightness_erv,Airtightness + ERV,Roofs,kWh,1124.88448459,378
+heating_demand,heating_demand.roofs,Roofs,ph_windows,PH Windows,Roofs,kWh,1133.91052214,378
+heating_demand,heating_demand.roofs,Roofs,smartrock_walls,Smartrock Walls,Roofs,kWh,1133.44063298,378
+heating_demand,heating_demand.floor_slabs,Floor Slabs,code_min,Code Min,Floor Slabs,kWh,2189.56291905,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,ph_assemblies,PH Assemblies,Floor Slabs,kWh,1185.46943012,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,airtightness_erv,Airtightness + ERV,Floor Slabs,kWh,1194.35433427,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,ph_windows,PH Windows,Floor Slabs,kWh,1206.55422536,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,smartrock_walls,Smartrock Walls,Floor Slabs,kWh,1236.84059161,379
+heating_demand,heating_demand.windows,Windows,code_min,Code Min,Windows,kWh,8470.12233084,383
+heating_demand,heating_demand.windows,Windows,ph_assemblies,PH Assemblies,Windows,kWh,8433.72583296,383
+heating_demand,heating_demand.windows,Windows,airtightness_erv,Airtightness + ERV,Windows,kWh,8493.00487756,383
+heating_demand,heating_demand.windows,Windows,ph_windows,PH Windows,Windows,kWh,4474.65960367,383
+heating_demand,heating_demand.windows,Windows,smartrock_walls,Smartrock Walls,Windows,kWh,4472.80531801,383
+heating_demand,heating_demand.exterior_door,Exterior door,code_min,Code Min,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,ph_assemblies,PH Assemblies,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,airtightness_erv,Airtightness + ERV,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,ph_windows,PH Windows,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,smartrock_walls,Smartrock Walls,Exterior door,kWh,,384
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,code_min,Code Min,Thermal Bridges,kWh,3868.62986861,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,ph_assemblies,PH Assemblies,Thermal Bridges,kWh,3374.90289549,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,airtightness_erv,Airtightness + ERV,Thermal Bridges,kWh,3398.62444196,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,ph_windows,PH Windows,Thermal Bridges,kWh,2608.59632175,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,smartrock_walls,Smartrock Walls,Thermal Bridges,kWh,2468.59046384,385
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),code_min,Code Min,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),ph_assemblies,PH Assemblies,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),airtightness_erv,Airtightness + ERV,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),ph_windows,PH Windows,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),smartrock_walls,Smartrock Walls,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_bg,TB (BG),code_min,Code Min,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),ph_assemblies,PH Assemblies,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),airtightness_erv,Airtightness + ERV,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),ph_windows,PH Windows,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),smartrock_walls,Smartrock Walls,TB (BG),kWh,,387
+heating_demand,heating_demand.ventilation,Ventilation,code_min,Code Min,Ventilation,kWh,6285.40821519,388
+heating_demand,heating_demand.ventilation,Ventilation,ph_assemblies,PH Assemblies,Ventilation,kWh,6258.39953245,388
+heating_demand,heating_demand.ventilation,Ventilation,airtightness_erv,Airtightness + ERV,Ventilation,kWh,2243.59878502,388
+heating_demand,heating_demand.ventilation,Ventilation,ph_windows,PH Windows,Ventilation,kWh,2261.60135076,388
+heating_demand,heating_demand.ventilation,Ventilation,smartrock_walls,Smartrock Walls,Ventilation,kWh,2260.66414987,388
+heating_demand,heating_demand.heating_demand,Heating Demand,code_min,Code Min,Heating Demand,kWh,19680.0198515,389
+heating_demand,heating_demand.heating_demand,Heating Demand,ph_assemblies,PH Assemblies,Heating Demand,kWh,17359.4028678,389
+heating_demand,heating_demand.heating_demand,Heating Demand,airtightness_erv,Airtightness + ERV,Heating Demand,kWh,13571.9325628,389
+heating_demand,heating_demand.heating_demand,Heating Demand,ph_windows,PH Windows,Heating Demand,kWh,9177.41560785,389
+heating_demand,heating_demand.heating_demand,Heating Demand,smartrock_walls,Smartrock Walls,Heating Demand,kWh,8531.04554759,389
+heating_demand,heating_demand.north,North,code_min,Code Min,North,kWh,30.4765433871,390
+heating_demand,heating_demand.north,North,ph_assemblies,PH Assemblies,North,kWh,30.4765433871,390
+heating_demand,heating_demand.north,North,airtightness_erv,Airtightness + ERV,North,kWh,30.4765433871,390
+heating_demand,heating_demand.north,North,ph_windows,PH Windows,North,kWh,30.2768867957,390
+heating_demand,heating_demand.north,North,smartrock_walls,Smartrock Walls,North,kWh,30.2768867957,390
+heating_demand,heating_demand.east,East,code_min,Code Min,East,kWh,1186.00427816,391
+heating_demand,heating_demand.east,East,ph_assemblies,PH Assemblies,East,kWh,1186.00427816,391
+heating_demand,heating_demand.east,East,airtightness_erv,Airtightness + ERV,East,kWh,1186.00427816,391
+heating_demand,heating_demand.east,East,ph_windows,PH Windows,East,kWh,1182.6656095,391
+heating_demand,heating_demand.east,East,smartrock_walls,Smartrock Walls,East,kWh,1182.6656095,391
+heating_demand,heating_demand.south,South,code_min,Code Min,South,kWh,2640.61615021,392
+heating_demand,heating_demand.south,South,ph_assemblies,PH Assemblies,South,kWh,2640.61615021,392
+heating_demand,heating_demand.south,South,airtightness_erv,Airtightness + ERV,South,kWh,2640.61615021,392
+heating_demand,heating_demand.south,South,ph_windows,PH Windows,South,kWh,2631.28978646,392
+heating_demand,heating_demand.south,South,smartrock_walls,Smartrock Walls,South,kWh,2631.28978646,392
+heating_demand,heating_demand.west,West,code_min,Code Min,West,kWh,1001.19675238,393
+heating_demand,heating_demand.west,West,ph_assemblies,PH Assemblies,West,kWh,1001.19675238,393
+heating_demand,heating_demand.west,West,airtightness_erv,Airtightness + ERV,West,kWh,1001.19675238,393
+heating_demand,heating_demand.west,West,ph_windows,PH Windows,West,kWh,996.903305545,393
+heating_demand,heating_demand.west,West,smartrock_walls,Smartrock Walls,West,kWh,996.903305545,393
+heating_demand,heating_demand.horizontal,Horizontal,code_min,Code Min,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,ph_assemblies,PH Assemblies,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,airtightness_erv,Airtightness + ERV,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,ph_windows,PH Windows,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,smartrock_walls,Smartrock Walls,Horizontal,kWh,0,394
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,code_min,Code Min,Sum opaque areas,kWh,1894.02115501,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,ph_assemblies,PH Assemblies,Sum opaque areas,kWh,1612.59250407,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,airtightness_erv,Airtightness + ERV,Sum opaque areas,kWh,1612.59250407,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,ph_windows,PH Windows,Sum opaque areas,kWh,1444.92379438,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,smartrock_walls,Smartrock Walls,Sum opaque areas,kWh,1347.7759159,395
+heating_demand,heating_demand.internal_gains,Internal Gains,code_min,Code Min,Internal Gains,kWh,3315.97129082,396
+heating_demand,heating_demand.internal_gains,Internal Gains,ph_assemblies,PH Assemblies,Internal Gains,kWh,3315.97129082,396
+heating_demand,heating_demand.internal_gains,Internal Gains,airtightness_erv,Airtightness + ERV,Internal Gains,kWh,3315.97129082,396
+heating_demand,heating_demand.internal_gains,Internal Gains,ph_windows,PH Windows,Internal Gains,kWh,3315.97129082,396
+heating_demand,heating_demand.internal_gains,Internal Gains,smartrock_walls,Smartrock Walls,Internal Gains,kWh,3315.97129082,396
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,code_min,Code Min,Cooling Demand,kWh,2234.02639854,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,ph_assemblies,PH Assemblies,Cooling Demand,kWh,2257.51964531,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,airtightness_erv,Airtightness + ERV,Cooling Demand,kWh,2316.27651344,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,ph_windows,PH Windows,Cooling Demand,kWh,2394.70478106,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,smartrock_walls,Smartrock Walls,Cooling Demand,kWh,2415.59249456,399
+cooling_demand,cooling_demand.walls_ag,Walls (AG),code_min,Code Min,Walls (AG),kWh,5403.03908984,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),ph_assemblies,PH Assemblies,Walls (AG),kWh,3720.1250786,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),airtightness_erv,Airtightness + ERV,Walls (AG),kWh,3720.1250786,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),ph_windows,PH Windows,Walls (AG),kWh,3772.17861655,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),smartrock_walls,Smartrock Walls,Walls (AG),kWh,3365.37508128,400
+cooling_demand,cooling_demand.walls_bg,Walls (BG),code_min,Code Min,Walls (BG),kWh,1558.17770172,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),ph_assemblies,PH Assemblies,Walls (BG),kWh,1637.41305069,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),airtightness_erv,Airtightness + ERV,Walls (BG),kWh,1666.11831905,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),ph_windows,PH Windows,Walls (BG),kWh,1689.98484061,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),smartrock_walls,Smartrock Walls,Walls (BG),kWh,1522.86887088,401
+cooling_demand,cooling_demand.roofs,Roofs,code_min,Code Min,Roofs,kWh,1794.89794435,402
+cooling_demand,cooling_demand.roofs,Roofs,ph_assemblies,PH Assemblies,Roofs,kWh,911.191565229,402
+cooling_demand,cooling_demand.roofs,Roofs,airtightness_erv,Airtightness + ERV,Roofs,kWh,911.191565229,402
+cooling_demand,cooling_demand.roofs,Roofs,ph_windows,PH Windows,Roofs,kWh,923.941336735,402
+cooling_demand,cooling_demand.roofs,Roofs,smartrock_walls,Smartrock Walls,Roofs,kWh,923.866111878,402
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,code_min,Code Min,Floor Slabs,kWh,2613.23588314,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,ph_assemblies,PH Assemblies,Floor Slabs,kWh,1279.71834296,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,airtightness_erv,Airtightness + ERV,Floor Slabs,kWh,1302.15291341,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,ph_windows,PH Windows,Floor Slabs,kWh,1320.80576671,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,smartrock_walls,Smartrock Walls,Floor Slabs,kWh,1360.78286573,403
+cooling_demand,cooling_demand.windows,Windows,code_min,Code Min,Windows,kWh,8768.81011926,407
+cooling_demand,cooling_demand.windows,Windows,ph_assemblies,PH Assemblies,Windows,kWh,6879.59920677,407
+cooling_demand,cooling_demand.windows,Windows,airtightness_erv,Airtightness + ERV,Windows,kWh,6879.59920677,407
+cooling_demand,cooling_demand.windows,Windows,ph_windows,PH Windows,Windows,kWh,3646.07514873,407
+cooling_demand,cooling_demand.windows,Windows,smartrock_walls,Smartrock Walls,Windows,kWh,3645.77829495,407
+cooling_demand,cooling_demand.exterior_door,Exterior door,code_min,Code Min,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,ph_assemblies,PH Assemblies,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,airtightness_erv,Airtightness + ERV,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,ph_windows,PH Windows,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,smartrock_walls,Smartrock Walls,Exterior door,kWh,,408
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,code_min,Code Min,Thermal Bridges,kWh,4005.05204228,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,ph_assemblies,PH Assemblies,Thermal Bridges,kWh,2752.99194479,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,airtightness_erv,Airtightness + ERV,Thermal Bridges,kWh,2752.99194479,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,ph_windows,PH Windows,Thermal Bridges,kWh,2125.55569902,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,smartrock_walls,Smartrock Walls,Thermal Bridges,kWh,2012.14515104,409
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),code_min,Code Min,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),ph_assemblies,PH Assemblies,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),airtightness_erv,Airtightness + ERV,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),ph_windows,PH Windows,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),smartrock_walls,Smartrock Walls,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_bg,TB (BG),code_min,Code Min,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),ph_assemblies,PH Assemblies,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),airtightness_erv,Airtightness + ERV,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),ph_windows,PH Windows,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),smartrock_walls,Smartrock Walls,TB (BG),kWh,,411
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),code_min,Code Min,Ventilation (Basic),kWh,1982.99816115,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),ph_assemblies,PH Assemblies,Ventilation (Basic),kWh,1825.10877518,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),airtightness_erv,Airtightness + ERV,Ventilation (Basic),kWh,748.749348031,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),ph_windows,PH Windows,Ventilation (Basic),kWh,898.927535629,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),smartrock_walls,Smartrock Walls,Ventilation (Basic),kWh,922.167082199,412
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),code_min,Code Min,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),ph_assemblies,PH Assemblies,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),airtightness_erv,Airtightness + ERV,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),ph_windows,PH Windows,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),smartrock_walls,Smartrock Walls,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.north,North,code_min,Code Min,North,kWh,54.5971996483,414
+cooling_demand,cooling_demand.north,North,ph_assemblies,PH Assemblies,North,kWh,51.5891313092,414
+cooling_demand,cooling_demand.north,North,airtightness_erv,Airtightness + ERV,North,kWh,51.5891313092,414
+cooling_demand,cooling_demand.north,North,ph_windows,PH Windows,North,kWh,51.2511628598,414
+cooling_demand,cooling_demand.north,North,smartrock_walls,Smartrock Walls,North,kWh,51.2511628598,414
+cooling_demand,cooling_demand.east,East,code_min,Code Min,East,kWh,1692.64452621,415
+cooling_demand,cooling_demand.east,East,ph_assemblies,PH Assemblies,East,kWh,1550.54525802,415
+cooling_demand,cooling_demand.east,East,airtightness_erv,Airtightness + ERV,East,kWh,1550.54525802,415
+cooling_demand,cooling_demand.east,East,ph_windows,PH Windows,East,kWh,1546.27017622,415
+cooling_demand,cooling_demand.east,East,smartrock_walls,Smartrock Walls,East,kWh,1546.27017622,415
+cooling_demand,cooling_demand.south,South,code_min,Code Min,South,kWh,1773.46612239,416
+cooling_demand,cooling_demand.south,South,ph_assemblies,PH Assemblies,South,kWh,1607.15482921,416
+cooling_demand,cooling_demand.south,South,airtightness_erv,Airtightness + ERV,South,kWh,1607.15482921,416
+cooling_demand,cooling_demand.south,South,ph_windows,PH Windows,South,kWh,1601.00088,416
+cooling_demand,cooling_demand.south,South,smartrock_walls,Smartrock Walls,South,kWh,1601.00088,416
+cooling_demand,cooling_demand.west,West,code_min,Code Min,West,kWh,1600.38808124,417
+cooling_demand,cooling_demand.west,West,ph_assemblies,PH Assemblies,West,kWh,1518.84373921,417
+cooling_demand,cooling_demand.west,West,airtightness_erv,Airtightness + ERV,West,kWh,1518.84373921,417
+cooling_demand,cooling_demand.west,West,ph_windows,PH Windows,West,kWh,1512.34289826,417
+cooling_demand,cooling_demand.west,West,smartrock_walls,Smartrock Walls,West,kWh,1512.34289826,417
+cooling_demand,cooling_demand.horizontal,Horizontal,code_min,Code Min,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,ph_assemblies,PH Assemblies,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,airtightness_erv,Airtightness + ERV,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,ph_windows,PH Windows,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,smartrock_walls,Smartrock Walls,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,code_min,Code Min,Sum opaque areas,kWh,2761.69195696,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,ph_assemblies,PH Assemblies,Sum opaque areas,kWh,2127.19855244,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,airtightness_erv,Airtightness + ERV,Sum opaque areas,kWh,2127.19855244,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,ph_windows,PH Windows,Sum opaque areas,kWh,1915.00650101,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,smartrock_walls,Smartrock Walls,Sum opaque areas,kWh,1793.32929623,419
+cooling_demand,cooling_demand.internal_gains,Internal Gains,code_min,Code Min,Internal Gains,kWh,4139.68145539,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,ph_assemblies,PH Assemblies,Internal Gains,kWh,3757.13663443,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,airtightness_erv,Airtightness + ERV,Internal Gains,kWh,3757.13663443,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,ph_windows,PH Windows,Internal Gains,kWh,3757.13663443,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,smartrock_walls,Smartrock Walls,Internal Gains,kWh,3757.13663443,420
+site_energy,site_energy.heating,Heating,code_min,Code Min,Heating,kWh,7171.45974532,423
+site_energy,site_energy.heating,Heating,ph_assemblies,PH Assemblies,Heating,kWh,6442.73307312,423
+site_energy,site_energy.heating,Heating,airtightness_erv,Airtightness + ERV,Heating,kWh,4882.84005584,423
+site_energy,site_energy.heating,Heating,ph_windows,PH Windows,Heating,kWh,3470.41633029,423
+site_energy,site_energy.heating,Heating,smartrock_walls,Smartrock Walls,Heating,kWh,3225.62307651,423
+site_energy,site_energy.cooling,Cooling,code_min,Code Min,Cooling,kWh,2920.41980031,424
+site_energy,site_energy.cooling,Cooling,ph_assemblies,PH Assemblies,Cooling,kWh,2883.04584894,424
+site_energy,site_energy.cooling,Cooling,airtightness_erv,Airtightness + ERV,Cooling,kWh,2273.19232601,424
+site_energy,site_energy.cooling,Cooling,ph_windows,PH Windows,Cooling,kWh,2110.18250012,424
+site_energy,site_energy.cooling,Cooling,smartrock_walls,Smartrock Walls,Cooling,kWh,2090.01482368,424
+site_energy,site_energy.dhw,DHW,code_min,Code Min,DHW,kWh,5817.04186474,425
+site_energy,site_energy.dhw,DHW,ph_assemblies,PH Assemblies,DHW,kWh,5819.42297086,425
+site_energy,site_energy.dhw,DHW,airtightness_erv,Airtightness + ERV,DHW,kWh,5825.56085838,425
+site_energy,site_energy.dhw,DHW,ph_windows,PH Windows,DHW,kWh,5840.90910478,425
+site_energy,site_energy.dhw,DHW,smartrock_walls,Smartrock Walls,DHW,kWh,5845.40627074,425
+site_energy,site_energy.dishwashing,Dishwashing,code_min,Code Min,Dishwashing,kWh,194.233337458,426
+site_energy,site_energy.dishwashing,Dishwashing,ph_assemblies,PH Assemblies,Dishwashing,kWh,194.233337458,426
+site_energy,site_energy.dishwashing,Dishwashing,airtightness_erv,Airtightness + ERV,Dishwashing,kWh,194.233337458,426
+site_energy,site_energy.dishwashing,Dishwashing,ph_windows,PH Windows,Dishwashing,kWh,194.233337458,426
+site_energy,site_energy.dishwashing,Dishwashing,smartrock_walls,Smartrock Walls,Dishwashing,kWh,194.233337458,426
+site_energy,site_energy.clothes_washing,Clothes Washing,code_min,Code Min,Clothes Washing,kWh,147.844193622,427
+site_energy,site_energy.clothes_washing,Clothes Washing,ph_assemblies,PH Assemblies,Clothes Washing,kWh,147.844193622,427
+site_energy,site_energy.clothes_washing,Clothes Washing,airtightness_erv,Airtightness + ERV,Clothes Washing,kWh,147.844193622,427
+site_energy,site_energy.clothes_washing,Clothes Washing,ph_windows,PH Windows,Clothes Washing,kWh,147.844193622,427
+site_energy,site_energy.clothes_washing,Clothes Washing,smartrock_walls,Smartrock Walls,Clothes Washing,kWh,147.844193622,427
+site_energy,site_energy.clothes_drying,Clothes Drying,code_min,Code Min,Clothes Drying,kWh,299.115544558,428
+site_energy,site_energy.clothes_drying,Clothes Drying,ph_assemblies,PH Assemblies,Clothes Drying,kWh,299.115544558,428
+site_energy,site_energy.clothes_drying,Clothes Drying,airtightness_erv,Airtightness + ERV,Clothes Drying,kWh,299.115544558,428
+site_energy,site_energy.clothes_drying,Clothes Drying,ph_windows,PH Windows,Clothes Drying,kWh,299.115544558,428
+site_energy,site_energy.clothes_drying,Clothes Drying,smartrock_walls,Smartrock Walls,Clothes Drying,kWh,299.115544558,428
+site_energy,site_energy.refrigerator,Refrigerator,code_min,Code Min,Refrigerator,kWh,222.65,429
+site_energy,site_energy.refrigerator,Refrigerator,ph_assemblies,PH Assemblies,Refrigerator,kWh,222.65,429
+site_energy,site_energy.refrigerator,Refrigerator,airtightness_erv,Airtightness + ERV,Refrigerator,kWh,222.65,429
+site_energy,site_energy.refrigerator,Refrigerator,ph_windows,PH Windows,Refrigerator,kWh,222.65,429
+site_energy,site_energy.refrigerator,Refrigerator,smartrock_walls,Smartrock Walls,Refrigerator,kWh,222.65,429
+site_energy,site_energy.cooking,Cooking,code_min,Code Min,Cooking,kWh,393.234577579,430
+site_energy,site_energy.cooking,Cooking,ph_assemblies,PH Assemblies,Cooking,kWh,393.234577579,430
+site_energy,site_energy.cooking,Cooking,airtightness_erv,Airtightness + ERV,Cooking,kWh,393.234577579,430
+site_energy,site_energy.cooking,Cooking,ph_windows,PH Windows,Cooking,kWh,393.234577579,430
+site_energy,site_energy.cooking,Cooking,smartrock_walls,Smartrock Walls,Cooking,kWh,393.234577579,430
+site_energy,site_energy.phi_lighting,PHI Lighting,code_min,Code Min,PHI Lighting,kWh,190.262618016,431
+site_energy,site_energy.phi_lighting,PHI Lighting,ph_assemblies,PH Assemblies,PHI Lighting,kWh,190.262618016,431
+site_energy,site_energy.phi_lighting,PHI Lighting,airtightness_erv,Airtightness + ERV,PHI Lighting,kWh,190.262618016,431
+site_energy,site_energy.phi_lighting,PHI Lighting,ph_windows,PH Windows,PHI Lighting,kWh,190.262618016,431
+site_energy,site_energy.phi_lighting,PHI Lighting,smartrock_walls,Smartrock Walls,PHI Lighting,kWh,190.262618016,431
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,code_min,Code Min,PHI Consumer Elec.,kWh,592.602534032,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,ph_assemblies,PH Assemblies,PHI Consumer Elec.,kWh,592.602534032,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,airtightness_erv,Airtightness + ERV,PHI Consumer Elec.,kWh,592.602534032,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,ph_windows,PH Windows,PHI Consumer Elec.,kWh,592.602534032,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,smartrock_walls,Smartrock Walls,PHI Consumer Elec.,kWh,592.602534032,432
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,code_min,Code Min,PHI Small Appliances,kWh,64.4060841644,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,ph_assemblies,PH Assemblies,PHI Small Appliances,kWh,64.4060841644,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,airtightness_erv,Airtightness + ERV,PHI Small Appliances,kWh,64.4060841644,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,ph_windows,PH Windows,PHI Small Appliances,kWh,64.4060841644,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,smartrock_walls,Smartrock Walls,PHI Small Appliances,kWh,64.4060841644,433
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,code_min,Code Min,Phius Int. Lighting,kWh,0,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,ph_assemblies,PH Assemblies,Phius Int. Lighting,kWh,0,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,airtightness_erv,Airtightness + ERV,Phius Int. Lighting,kWh,0,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,ph_windows,PH Windows,Phius Int. Lighting,kWh,0,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,smartrock_walls,Smartrock Walls,Phius Int. Lighting,kWh,0,434
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,code_min,Code Min,Phius Ext. Lighting,kWh,0,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,ph_assemblies,PH Assemblies,Phius Ext. Lighting,kWh,0,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,airtightness_erv,Airtightness + ERV,Phius Ext. Lighting,kWh,0,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,ph_windows,PH Windows,Phius Ext. Lighting,kWh,0,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,smartrock_walls,Smartrock Walls,Phius Ext. Lighting,kWh,0,435
+site_energy,site_energy.phius_mel,Phius MEL,code_min,Code Min,Phius MEL,kWh,0,436
+site_energy,site_energy.phius_mel,Phius MEL,ph_assemblies,PH Assemblies,Phius MEL,kWh,0,436
+site_energy,site_energy.phius_mel,Phius MEL,airtightness_erv,Airtightness + ERV,Phius MEL,kWh,0,436
+site_energy,site_energy.phius_mel,Phius MEL,ph_windows,PH Windows,Phius MEL,kWh,0,436
+site_energy,site_energy.phius_mel,Phius MEL,smartrock_walls,Smartrock Walls,Phius MEL,kWh,0,436
+site_energy,site_energy.aux_elec,Aux Elec,code_min,Code Min,Aux Elec,kWh,0,437
+site_energy,site_energy.aux_elec,Aux Elec,ph_assemblies,PH Assemblies,Aux Elec,kWh,0,437
+site_energy,site_energy.aux_elec,Aux Elec,airtightness_erv,Airtightness + ERV,Aux Elec,kWh,0,437
+site_energy,site_energy.aux_elec,Aux Elec,ph_windows,PH Windows,Aux Elec,kWh,0,437
+site_energy,site_energy.aux_elec,Aux Elec,smartrock_walls,Smartrock Walls,Aux Elec,kWh,0,437
+site_energy,site_energy.solar_pv,Solar PV,code_min,Code Min,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,ph_assemblies,PH Assemblies,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,airtightness_erv,Airtightness + ERV,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,ph_windows,PH Windows,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,smartrock_walls,Smartrock Walls,Solar PV,kWh,0,438
+primary_energy,primary_energy.heating,Heating,code_min,Code Min,Heating,kWh,18645.7953378,441
+primary_energy,primary_energy.heating,Heating,ph_assemblies,PH Assemblies,Heating,kWh,16751.1059901,441
+primary_energy,primary_energy.heating,Heating,airtightness_erv,Airtightness + ERV,Heating,kWh,12695.3841452,441
+primary_energy,primary_energy.heating,Heating,ph_windows,PH Windows,Heating,kWh,9023.08245876,441
+primary_energy,primary_energy.heating,Heating,smartrock_walls,Smartrock Walls,Heating,kWh,8386.61999894,441
+primary_energy,primary_energy.cooling,Cooling,code_min,Code Min,Cooling,kWh,7593.0914808,442
+primary_energy,primary_energy.cooling,Cooling,ph_assemblies,PH Assemblies,Cooling,kWh,7495.91920724,442
+primary_energy,primary_energy.cooling,Cooling,airtightness_erv,Airtightness + ERV,Cooling,kWh,5910.30004763,442
+primary_energy,primary_energy.cooling,Cooling,ph_windows,PH Windows,Cooling,kWh,5486.47450031,442
+primary_energy,primary_energy.cooling,Cooling,smartrock_walls,Smartrock Walls,Cooling,kWh,5434.03854156,442
+primary_energy,primary_energy.dhw,DHW,code_min,Code Min,DHW,kWh,6740.49094747,443
+primary_energy,primary_energy.dhw,DHW,ph_assemblies,PH Assemblies,DHW,kWh,6743.1101642,443
+primary_energy,primary_energy.dhw,DHW,airtightness_erv,Airtightness + ERV,DHW,kWh,6749.86184048,443
+primary_energy,primary_energy.dhw,DHW,ph_windows,PH Windows,DHW,kWh,6766.74491151,443
+primary_energy,primary_energy.dhw,DHW,smartrock_walls,Smartrock Walls,DHW,kWh,6771.69179407,443
+primary_energy,primary_energy.dishwashing,Dishwashing,code_min,Code Min,Dishwashing,kWh,505.006677391,444
+primary_energy,primary_energy.dishwashing,Dishwashing,ph_assemblies,PH Assemblies,Dishwashing,kWh,505.006677391,444
+primary_energy,primary_energy.dishwashing,Dishwashing,airtightness_erv,Airtightness + ERV,Dishwashing,kWh,505.006677391,444
+primary_energy,primary_energy.dishwashing,Dishwashing,ph_windows,PH Windows,Dishwashing,kWh,505.006677391,444
+primary_energy,primary_energy.dishwashing,Dishwashing,smartrock_walls,Smartrock Walls,Dishwashing,kWh,505.006677391,444
+primary_energy,primary_energy.clothes_washing,Clothes Washing,code_min,Code Min,Clothes Washing,kWh,384.394903417,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,ph_assemblies,PH Assemblies,Clothes Washing,kWh,384.394903417,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,airtightness_erv,Airtightness + ERV,Clothes Washing,kWh,384.394903417,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,ph_windows,PH Windows,Clothes Washing,kWh,384.394903417,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,smartrock_walls,Smartrock Walls,Clothes Washing,kWh,384.394903417,445
+primary_energy,primary_energy.clothes_drying,Clothes Drying,code_min,Code Min,Clothes Drying,kWh,777.700415851,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,ph_assemblies,PH Assemblies,Clothes Drying,kWh,777.700415851,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,airtightness_erv,Airtightness + ERV,Clothes Drying,kWh,777.700415851,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,ph_windows,PH Windows,Clothes Drying,kWh,777.700415851,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,smartrock_walls,Smartrock Walls,Clothes Drying,kWh,777.700415851,446
+primary_energy,primary_energy.refrigerator,Refrigerator,code_min,Code Min,Refrigerator,kWh,578.89,447
+primary_energy,primary_energy.refrigerator,Refrigerator,ph_assemblies,PH Assemblies,Refrigerator,kWh,578.89,447
+primary_energy,primary_energy.refrigerator,Refrigerator,airtightness_erv,Airtightness + ERV,Refrigerator,kWh,578.89,447
+primary_energy,primary_energy.refrigerator,Refrigerator,ph_windows,PH Windows,Refrigerator,kWh,578.89,447
+primary_energy,primary_energy.refrigerator,Refrigerator,smartrock_walls,Smartrock Walls,Refrigerator,kWh,578.89,447
+primary_energy,primary_energy.cooking,Cooking,code_min,Code Min,Cooking,kWh,1022.40990171,448
+primary_energy,primary_energy.cooking,Cooking,ph_assemblies,PH Assemblies,Cooking,kWh,1022.40990171,448
+primary_energy,primary_energy.cooking,Cooking,airtightness_erv,Airtightness + ERV,Cooking,kWh,1022.40990171,448
+primary_energy,primary_energy.cooking,Cooking,ph_windows,PH Windows,Cooking,kWh,1022.40990171,448
+primary_energy,primary_energy.cooking,Cooking,smartrock_walls,Smartrock Walls,Cooking,kWh,1022.40990171,448
+primary_energy,primary_energy.phi_lighting,PHI Lighting,code_min,Code Min,PHI Lighting,kWh,494.682806841,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,ph_assemblies,PH Assemblies,PHI Lighting,kWh,494.682806841,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,airtightness_erv,Airtightness + ERV,PHI Lighting,kWh,494.682806841,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,ph_windows,PH Windows,PHI Lighting,kWh,494.682806841,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,smartrock_walls,Smartrock Walls,PHI Lighting,kWh,494.682806841,449
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,code_min,Code Min,PHI Consumer Elec.,kWh,1540.76658848,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,ph_assemblies,PH Assemblies,PHI Consumer Elec.,kWh,1540.76658848,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,airtightness_erv,Airtightness + ERV,PHI Consumer Elec.,kWh,1540.76658848,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,ph_windows,PH Windows,PHI Consumer Elec.,kWh,1540.76658848,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,smartrock_walls,Smartrock Walls,PHI Consumer Elec.,kWh,1540.76658848,450
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,code_min,Code Min,PHI Small Appliances,kWh,167.455818827,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,ph_assemblies,PH Assemblies,PHI Small Appliances,kWh,167.455818827,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,airtightness_erv,Airtightness + ERV,PHI Small Appliances,kWh,167.455818827,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,ph_windows,PH Windows,PHI Small Appliances,kWh,167.455818827,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,smartrock_walls,Smartrock Walls,PHI Small Appliances,kWh,167.455818827,451
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,code_min,Code Min,Phius Int. Lighting,kWh,0,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,ph_assemblies,PH Assemblies,Phius Int. Lighting,kWh,0,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,airtightness_erv,Airtightness + ERV,Phius Int. Lighting,kWh,0,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,ph_windows,PH Windows,Phius Int. Lighting,kWh,0,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,smartrock_walls,Smartrock Walls,Phius Int. Lighting,kWh,0,452
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,code_min,Code Min,Phius Ext. Lighting,kWh,0,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,ph_assemblies,PH Assemblies,Phius Ext. Lighting,kWh,0,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,airtightness_erv,Airtightness + ERV,Phius Ext. Lighting,kWh,0,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,ph_windows,PH Windows,Phius Ext. Lighting,kWh,0,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,smartrock_walls,Smartrock Walls,Phius Ext. Lighting,kWh,0,453
+primary_energy,primary_energy.phius_mel,Phius MEL,code_min,Code Min,Phius MEL,kWh,0,454
+primary_energy,primary_energy.phius_mel,Phius MEL,ph_assemblies,PH Assemblies,Phius MEL,kWh,0,454
+primary_energy,primary_energy.phius_mel,Phius MEL,airtightness_erv,Airtightness + ERV,Phius MEL,kWh,0,454
+primary_energy,primary_energy.phius_mel,Phius MEL,ph_windows,PH Windows,Phius MEL,kWh,0,454
+primary_energy,primary_energy.phius_mel,Phius MEL,smartrock_walls,Smartrock Walls,Phius MEL,kWh,0,454
+primary_energy,primary_energy.aux_elec,Aux Elec,code_min,Code Min,Aux Elec,kWh,0,455
+primary_energy,primary_energy.aux_elec,Aux Elec,ph_assemblies,PH Assemblies,Aux Elec,kWh,0,455
+primary_energy,primary_energy.aux_elec,Aux Elec,airtightness_erv,Airtightness + ERV,Aux Elec,kWh,0,455
+primary_energy,primary_energy.aux_elec,Aux Elec,ph_windows,PH Windows,Aux Elec,kWh,0,455
+primary_energy,primary_energy.aux_elec,Aux Elec,smartrock_walls,Smartrock Walls,Aux Elec,kWh,0,455
+primary_energy,primary_energy.solar_pv,Solar PV,code_min,Code Min,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,ph_assemblies,PH Assemblies,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,airtightness_erv,Airtightness + ERV,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,ph_windows,PH Windows,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,smartrock_walls,Smartrock Walls,Solar PV,kWh,0,456
+certification_results,certification_results.heat_demand,Heat Demand,code_min,Code Min,Heat Demand,kWh/m2,79.6942954249,459
+certification_results,certification_results.heat_demand,Heat Demand,ph_assemblies,PH Assemblies,Heat Demand,kWh/m2,70.2969504598,459
+certification_results,certification_results.heat_demand,Heat Demand,airtightness_erv,Airtightness + ERV,Heat Demand,kWh/m2,54.9595788679,459
+certification_results,certification_results.heat_demand,Heat Demand,ph_windows,PH Windows,Heat Demand,kWh/m2,37.1639701692,459
+certification_results,certification_results.heat_demand,Heat Demand,smartrock_walls,Smartrock Walls,Heat Demand,kWh/m2,34.5464928025,459
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,code_min,Code Min,Sensible Cooling Demand,kWh/m2,9.04669614846,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,ph_assemblies,PH Assemblies,Sensible Cooling Demand,kWh/m2,9.14183211698,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,airtightness_erv,Airtightness + ERV,Sensible Cooling Demand,kWh/m2,9.37976821876,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,ph_windows,PH Windows,Sensible Cooling Demand,kWh/m2,9.69736370781,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,smartrock_walls,Smartrock Walls,Sensible Cooling Demand,kWh/m2,9.78194856206,460
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,code_min,Code Min,Latent Cooling Demand,kWh/m2,2.29598957582,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,ph_assemblies,PH Assemblies,Latent Cooling Demand,kWh/m2,2.29598957582,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,airtightness_erv,Airtightness + ERV,Latent Cooling Demand,kWh/m2,1.88809121962,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,ph_windows,PH Windows,Latent Cooling Demand,kWh/m2,1.88809121962,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,smartrock_walls,Smartrock Walls,Latent Cooling Demand,kWh/m2,1.88809121962,461
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,code_min,Code Min,Total Cooling Demand,kWh/m2,11.3426857243,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,ph_assemblies,PH Assemblies,Total Cooling Demand,kWh/m2,11.4378216928,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,airtightness_erv,Airtightness + ERV,Total Cooling Demand,kWh/m2,11.2678594384,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,ph_windows,PH Windows,Total Cooling Demand,kWh/m2,11.5854549274,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,smartrock_walls,Smartrock Walls,Total Cooling Demand,kWh/m2,11.6700397817,462
+certification_results,certification_results.peak_heat_load,Peak Heat Load,code_min,Code Min,Peak Heat Load,W/m2,51.4473535044,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,ph_assemblies,PH Assemblies,Peak Heat Load,W/m2,48.0359387551,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,airtightness_erv,Airtightness + ERV,Peak Heat Load,W/m2,35.9419430796,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,ph_windows,PH Windows,Peak Heat Load,W/m2,27.9615242279,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,smartrock_walls,Smartrock Walls,Peak Heat Load,W/m2,26.830622723,463
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,code_min,Code Min,Peak Cooling Load,W/m2,17.8204345175,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,ph_assemblies,PH Assemblies,Peak Cooling Load,W/m2,17.3770521619,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,airtightness_erv,Airtightness + ERV,Peak Cooling Load,W/m2,16.1138235394,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,ph_windows,PH Windows,Peak Cooling Load,W/m2,14.4459866768,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,smartrock_walls,Smartrock Walls,Peak Cooling Load,W/m2,14.2263879249,464
+certification_results,certification_results.pe_demand,PE Demand,code_min,Code Min,PE Demand,kWh/m2,155.706155945,465
+certification_results,certification_results.pe_demand,PE Demand,ph_assemblies,PH Assemblies,PE Demand,kWh/m2,147.650713265,465
+certification_results,certification_results.pe_demand,PE Demand,airtightness_erv,Airtightness + ERV,PE Demand,kWh/m2,124.833428023,465
+certification_results,certification_results.pe_demand,PE Demand,ph_windows,PH Windows,PE Demand,kWh/m2,108.314517378,465
+certification_results,certification_results.pe_demand,PE Demand,smartrock_walls,Smartrock Walls,PE Demand,kWh/m2,105.54485372,465
+certification_results,certification_results.per_demand,PER Demand,code_min,Code Min,PER Demand,kWh/m2,101.844629725,466
+certification_results,certification_results.per_demand,PER Demand,ph_assemblies,PH Assemblies,PER Demand,kWh/m2,97.1708224427,466
+certification_results,certification_results.per_demand,PER Demand,airtightness_erv,Airtightness + ERV,PER Demand,kWh/m2,83.5540267418,466
+certification_results,certification_results.per_demand,PER Demand,ph_windows,PH Windows,PER Demand,kWh/m2,73.9887920003,466
+certification_results,certification_results.per_demand,PER Demand,smartrock_walls,Smartrock Walls,PER Demand,kWh/m2,72.3922393147,466
+airtightness,airtightness.nv_system,"nV,system",code_min,Code Min,nV system,%,0.469418803531,470
+airtightness,airtightness.nv_system,"nV,system",ph_assemblies,PH Assemblies,nV system,%,0.469418803531,470
+airtightness,airtightness.nv_system,"nV,system",airtightness_erv,Airtightness + ERV,nV system,%,0.469418803531,470
+airtightness,airtightness.nv_system,"nV,system",ph_windows,PH Windows,nV system,%,0.469418803531,470
+airtightness,airtightness.nv_system,"nV,system",smartrock_walls,Smartrock Walls,nV system,%,0.469418803531,470
+airtightness,airtightness.hhr,hHR,code_min,Code Min,hHR,%,0.571918131874,471
+airtightness,airtightness.hhr,hHR,ph_assemblies,PH Assemblies,hHR,%,0.571918131874,471
+airtightness,airtightness.hhr,hHR,airtightness_erv,Airtightness + ERV,hHR,%,0.836954087818,471
+airtightness,airtightness.hhr,hHR,ph_windows,PH Windows,hHR,%,0.836954087818,471
+airtightness,airtightness.hhr,hHR,smartrock_walls,Smartrock Walls,hHR,%,0.836954087818,471
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",code_min,Code Min,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",ph_assemblies,PH Assemblies,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",airtightness_erv,Airtightness + ERV,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",ph_windows,PH Windows,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",smartrock_walls,Smartrock Walls,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",code_min,Code Min,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",ph_assemblies,PH Assemblies,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",airtightness_erv,Airtightness + ERV,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",ph_windows,PH Windows,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",smartrock_walls,Smartrock Walls,Wind protection coefficient  f,,15,473
+airtightness,airtightness.vn50,Vn50,code_min,Code Min,Vn50,m3,648.77003084,474
+airtightness,airtightness.vn50,Vn50,ph_assemblies,PH Assemblies,Vn50,m3,648.77003084,474
+airtightness,airtightness.vn50,Vn50,airtightness_erv,Airtightness + ERV,Vn50,m3,648.77003084,474
+airtightness,airtightness.vn50,Vn50,ph_windows,PH Windows,Vn50,m3,648.77003084,474
+airtightness,airtightness.vn50,Vn50,smartrock_walls,Smartrock Walls,Vn50,m3,648.77003084,474
+airtightness,airtightness.vv,VV,code_min,Code Min,VV,m3,617.359741578,475
+airtightness,airtightness.vv,VV,ph_assemblies,PH Assemblies,VV,m3,617.359741578,475
+airtightness,airtightness.vv,VV,airtightness_erv,Airtightness + ERV,VV,m3,617.359741578,475
+airtightness,airtightness.vv,VV,ph_windows,PH Windows,VV,m3,617.359741578,475
+airtightness,airtightness.vv,VV,smartrock_walls,Smartrock Walls,VV,m3,617.359741578,475
+airtightness,airtightness.gt,Gt,code_min,Code Min,Gt,kFh/a,73.1720913106,476
+airtightness,airtightness.gt,Gt,ph_assemblies,PH Assemblies,Gt,kFh/a,72.8576675323,476
+airtightness,airtightness.gt,Gt,airtightness_erv,Airtightness + ERV,Gt,kFh/a,73.3697701318,476
+airtightness,airtightness.gt,Gt,ph_windows,PH Windows,Gt,kFh/a,73.9584868485,476
+airtightness,airtightness.gt,Gt,smartrock_walls,Smartrock Walls,Gt,kFh/a,73.9278386709,476
+r_values,r_values.assembly_01,01ud-New_Wall,code_min,Code Min,01ud-New_Wall,m2,,480
+r_values,r_values.assembly_01,01ud-New_Wall,ph_assemblies,PH Assemblies,01ud-New_Wall,m2,,480
+r_values,r_values.assembly_01,01ud-New_Wall,airtightness_erv,Airtightness + ERV,01ud-New_Wall,m2,,480
+r_values,r_values.assembly_01,01ud-New_Wall,ph_windows,PH Windows,01ud-New_Wall,m2,,480
+r_values,r_values.assembly_01,01ud-New_Wall,smartrock_walls,Smartrock Walls,01ud-New_Wall,m2,,480
+r_values,r_values.assembly_02,02ud-Ext_Wall,code_min,Code Min,02ud-Ext_Wall,m2,,481
+r_values,r_values.assembly_02,02ud-Ext_Wall,ph_assemblies,PH Assemblies,02ud-Ext_Wall,m2,,481
+r_values,r_values.assembly_02,02ud-Ext_Wall,airtightness_erv,Airtightness + ERV,02ud-Ext_Wall,m2,,481
+r_values,r_values.assembly_02,02ud-Ext_Wall,ph_windows,PH Windows,02ud-Ext_Wall,m2,,481
+r_values,r_values.assembly_02,02ud-Ext_Wall,smartrock_walls,Smartrock Walls,02ud-Ext_Wall,m2,,481
+r_values,r_values.assembly_03,03ud-Ext_Roof,code_min,Code Min,03ud-Ext_Roof,m2,,482
+r_values,r_values.assembly_03,03ud-Ext_Roof,ph_assemblies,PH Assemblies,03ud-Ext_Roof,m2,,482
+r_values,r_values.assembly_03,03ud-Ext_Roof,airtightness_erv,Airtightness + ERV,03ud-Ext_Roof,m2,,482
+r_values,r_values.assembly_03,03ud-Ext_Roof,ph_windows,PH Windows,03ud-Ext_Roof,m2,,482
+r_values,r_values.assembly_03,03ud-Ext_Roof,smartrock_walls,Smartrock Walls,03ud-Ext_Roof,m2,,482
+r_values,r_values.assembly_04,04ud-Ground_Wall,code_min,Code Min,04ud-Ground_Wall,m2,,483
+r_values,r_values.assembly_04,04ud-Ground_Wall,ph_assemblies,PH Assemblies,04ud-Ground_Wall,m2,,483
+r_values,r_values.assembly_04,04ud-Ground_Wall,airtightness_erv,Airtightness + ERV,04ud-Ground_Wall,m2,,483
+r_values,r_values.assembly_04,04ud-Ground_Wall,ph_windows,PH Windows,04ud-Ground_Wall,m2,,483
+r_values,r_values.assembly_04,04ud-Ground_Wall,smartrock_walls,Smartrock Walls,04ud-Ground_Wall,m2,,483
+r_values,r_values.assembly_05,05ud-Ground_Floor,code_min,Code Min,05ud-Ground_Floor,m2,,484
+r_values,r_values.assembly_05,05ud-Ground_Floor,ph_assemblies,PH Assemblies,05ud-Ground_Floor,m2,,484
+r_values,r_values.assembly_05,05ud-Ground_Floor,airtightness_erv,Airtightness + ERV,05ud-Ground_Floor,m2,,484
+r_values,r_values.assembly_05,05ud-Ground_Floor,ph_windows,PH Windows,05ud-Ground_Floor,m2,,484
+r_values,r_values.assembly_05,05ud-Ground_Floor,smartrock_walls,Smartrock Walls,05ud-Ground_Floor,m2,,484
+r_values,r_values.assembly_06,06ud-Generic Interior Ceiling,code_min,Code Min,06ud-Generic Interior Ceiling,m2,,485
+r_values,r_values.assembly_06,06ud-Generic Interior Ceiling,ph_assemblies,PH Assemblies,06ud-Generic Interior Ceiling,m2,,485
+r_values,r_values.assembly_06,06ud-Generic Interior Ceiling,airtightness_erv,Airtightness + ERV,06ud-Generic Interior Ceiling,m2,,485
+r_values,r_values.assembly_06,06ud-Generic Interior Ceiling,ph_windows,PH Windows,06ud-Generic Interior Ceiling,m2,,485
+r_values,r_values.assembly_06,06ud-Generic Interior Ceiling,smartrock_walls,Smartrock Walls,06ud-Generic Interior Ceiling,m2,,485
+r_values,r_values.assembly_07,07ud-Generic Interior Wall,code_min,Code Min,07ud-Generic Interior Wall,m2,,486
+r_values,r_values.assembly_07,07ud-Generic Interior Wall,ph_assemblies,PH Assemblies,07ud-Generic Interior Wall,m2,,486
+r_values,r_values.assembly_07,07ud-Generic Interior Wall,airtightness_erv,Airtightness + ERV,07ud-Generic Interior Wall,m2,,486
+r_values,r_values.assembly_07,07ud-Generic Interior Wall,ph_windows,PH Windows,07ud-Generic Interior Wall,m2,,486
+r_values,r_values.assembly_07,07ud-Generic Interior Wall,smartrock_walls,Smartrock Walls,07ud-Generic Interior Wall,m2,,486
+r_values,r_values.assembly_08,08ud-Ext_Floor,code_min,Code Min,08ud-Ext_Floor,m2,,487
+r_values,r_values.assembly_08,08ud-Ext_Floor,ph_assemblies,PH Assemblies,08ud-Ext_Floor,m2,,487
+r_values,r_values.assembly_08,08ud-Ext_Floor,airtightness_erv,Airtightness + ERV,08ud-Ext_Floor,m2,,487
+r_values,r_values.assembly_08,08ud-Ext_Floor,ph_windows,PH Windows,08ud-Ext_Floor,m2,,487
+r_values,r_values.assembly_08,08ud-Ext_Floor,smartrock_walls,Smartrock Walls,08ud-Ext_Floor,m2,,487
+r_values,r_values.assembly_09,09ud-Generic Interior Floor,code_min,Code Min,09ud-Generic Interior Floor,m2,,488
+r_values,r_values.assembly_09,09ud-Generic Interior Floor,ph_assemblies,PH Assemblies,09ud-Generic Interior Floor,m2,,488
+r_values,r_values.assembly_09,09ud-Generic Interior Floor,airtightness_erv,Airtightness + ERV,09ud-Generic Interior Floor,m2,,488
+r_values,r_values.assembly_09,09ud-Generic Interior Floor,ph_windows,PH Windows,09ud-Generic Interior Floor,m2,,488
+r_values,r_values.assembly_09,09ud-Generic Interior Floor,smartrock_walls,Smartrock Walls,09ud-Generic Interior Floor,m2,,488
+r_values,r_values.gt_a,Gt-A,code_min,Code Min,Gt-A,kFh/y,73.1720913106,490
+r_values,r_values.gt_a,Gt-A,ph_assemblies,PH Assemblies,Gt-A,kFh/y,72.8576675323,490
+r_values,r_values.gt_a,Gt-A,airtightness_erv,Airtightness + ERV,Gt-A,kFh/y,73.3697701318,490
+r_values,r_values.gt_a,Gt-A,ph_windows,PH Windows,Gt-A,kFh/y,73.9584868485,490
+r_values,r_values.gt_a,Gt-A,smartrock_walls,Smartrock Walls,Gt-A,kFh/y,73.9278386709,490
+r_values,r_values.gt_b,Gt-B,code_min,Code Min,Gt-B,kFh/y,32.7801305489,491
+r_values,r_values.gt_b,Gt-B,ph_assemblies,PH Assemblies,Gt-B,kFh/y,35.875462176,491
+r_values,r_values.gt_b,Gt-B,airtightness_erv,Airtightness + ERV,Gt-B,kFh/y,36.1443430384,491
+r_values,r_values.gt_b,Gt-B,ph_windows,PH Windows,Gt-B,kFh/y,36.5135442344,491
+r_values,r_values.gt_b,Gt-B,smartrock_walls,Smartrock Walls,Gt-B,kFh/y,37.430090338,491
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,code_min,Code Min,Certification Compliant?,,No,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,ph_assemblies,PH Assemblies,Certification Compliant?,,No,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,airtightness_erv,Airtightness + ERV,Certification Compliant?,,No,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,ph_windows,PH Windows,Certification Compliant?,,Yes,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,smartrock_walls,Smartrock Walls,Certification Compliant?,,Yes,493
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,code_min,Code Min,Peak Heat Load,Btuh,43349.9331894,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,ph_assemblies,PH Assemblies,Peak Heat Load,Btuh,40475.4490539,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,airtightness_erv,Airtightness + ERV,Peak Heat Load,Btuh,30284.9558834,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,ph_windows,PH Windows,Peak Heat Load,Btuh,23560.5939779,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,smartrock_walls,Smartrock Walls,Peak Heat Load,Btuh,22607.6877283,497
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,code_min,Code Min,Peak Sensible Cooling Load,Btuh,15015.6342964,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,ph_assemblies,PH Assemblies,Peak Sensible Cooling Load,Btuh,14642.0369356,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,airtightness_erv,Airtightness + ERV,Peak Sensible Cooling Load,Btuh,13577.6308454,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,ph_windows,PH Windows,Peak Sensible Cooling Load,Btuh,12172.2987606,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,smartrock_walls,Smartrock Walls,Peak Sensible Cooling Load,Btuh,11987.2631741,498
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,code_min,Code Min,Peak Latent Cooling Load,Btuh,5680.98787272,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,ph_assemblies,PH Assemblies,Peak Latent Cooling Load,Btuh,5680.98787272,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,airtightness_erv,Airtightness + ERV,Peak Latent Cooling Load,Btuh,2554.27299061,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,ph_windows,PH Windows,Peak Latent Cooling Load,Btuh,2554.27299061,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,smartrock_walls,Smartrock Walls,Peak Latent Cooling Load,Btuh,2554.27299061,499
+co2e,co2e.heating,Heating,code_min,Code Min,Heating,tonsCO2e,2.06433738955,502
+co2e,co2e.heating,Heating,ph_assemblies,PH Assemblies,Heating,tonsCO2e,1.85457009396,502
+co2e,co2e.heating,Heating,airtightness_erv,Airtightness + ERV,Heating,tonsCO2e,1.40554777582,502
+co2e,co2e.heating,Heating,ph_windows,PH Windows,Heating,tonsCO2e,0.998975165773,502
+co2e,co2e.heating,Heating,smartrock_walls,Smartrock Walls,Heating,tonsCO2e,0.928510311416,502
+co2e,co2e.cooling,Cooling,code_min,Code Min,Cooling,tonsCO2e,0.840656156632,503
+co2e,co2e.cooling,Cooling,ph_assemblies,PH Assemblies,Cooling,tonsCO2e,0.829897894306,503
+co2e,co2e.cooling,Cooling,airtightness_erv,Airtightness + ERV,Cooling,tonsCO2e,0.6543487768,503
+co2e,co2e.cooling,Cooling,ph_windows,PH Windows,Cooling,tonsCO2e,0.607425655091,503
+co2e,co2e.cooling,Cooling,smartrock_walls,Smartrock Walls,Cooling,tonsCO2e,0.601620297463,503
+co2e,co2e.dhw,DHW,code_min,Code Min,DHW,tonsCO2e,1.0784522585,504
+co2e,co2e.dhw,DHW,ph_assemblies,PH Assemblies,DHW,tonsCO2e,1.07888375974,504
+co2e,co2e.dhw,DHW,airtightness_erv,Airtightness + ERV,DHW,tonsCO2e,1.07999606045,504
+co2e,co2e.dhw,DHW,ph_windows,PH Windows,DHW,tonsCO2e,1.08277745151,504
+co2e,co2e.dhw,DHW,smartrock_walls,Smartrock Walls,DHW,tonsCO2e,1.0835924226,504
+co2e,co2e.dishwashing,Dishwashing,code_min,Code Min,Dishwashing,tonsCO2e,0.0559109518913,505
+co2e,co2e.dishwashing,Dishwashing,ph_assemblies,PH Assemblies,Dishwashing,tonsCO2e,0.0559109518913,505
+co2e,co2e.dishwashing,Dishwashing,airtightness_erv,Airtightness + ERV,Dishwashing,tonsCO2e,0.0559109518913,505
+co2e,co2e.dishwashing,Dishwashing,ph_windows,PH Windows,Dishwashing,tonsCO2e,0.0559109518913,505
+co2e,co2e.dishwashing,Dishwashing,smartrock_walls,Smartrock Walls,Dishwashing,tonsCO2e,0.0559109518913,505
+co2e,co2e.clothes_washing,Clothes Washing,code_min,Code Min,Clothes Washing,tonsCO2e,0.0425576253036,506
+co2e,co2e.clothes_washing,Clothes Washing,ph_assemblies,PH Assemblies,Clothes Washing,tonsCO2e,0.0425576253036,506
+co2e,co2e.clothes_washing,Clothes Washing,airtightness_erv,Airtightness + ERV,Clothes Washing,tonsCO2e,0.0425576253036,506
+co2e,co2e.clothes_washing,Clothes Washing,ph_windows,PH Windows,Clothes Washing,tonsCO2e,0.0425576253036,506
+co2e,co2e.clothes_washing,Clothes Washing,smartrock_walls,Smartrock Walls,Clothes Washing,tonsCO2e,0.0425576253036,506
+co2e,co2e.clothes_drying,Clothes Drying,code_min,Code Min,Clothes Drying,tonsCO2e,0.0861017734679,507
+co2e,co2e.clothes_drying,Clothes Drying,ph_assemblies,PH Assemblies,Clothes Drying,tonsCO2e,0.0861017734679,507
+co2e,co2e.clothes_drying,Clothes Drying,airtightness_erv,Airtightness + ERV,Clothes Drying,tonsCO2e,0.0861017734679,507
+co2e,co2e.clothes_drying,Clothes Drying,ph_windows,PH Windows,Clothes Drying,tonsCO2e,0.0861017734679,507
+co2e,co2e.clothes_drying,Clothes Drying,smartrock_walls,Smartrock Walls,Clothes Drying,tonsCO2e,0.0861017734679,507
+co2e,co2e.refrigerator,Refrigerator,code_min,Code Min,Refrigerator,tonsCO2e,0.064090817784,508
+co2e,co2e.refrigerator,Refrigerator,ph_assemblies,PH Assemblies,Refrigerator,tonsCO2e,0.064090817784,508
+co2e,co2e.refrigerator,Refrigerator,airtightness_erv,Airtightness + ERV,Refrigerator,tonsCO2e,0.064090817784,508
+co2e,co2e.refrigerator,Refrigerator,ph_windows,PH Windows,Refrigerator,tonsCO2e,0.064090817784,508
+co2e,co2e.refrigerator,Refrigerator,smartrock_walls,Smartrock Walls,Refrigerator,tonsCO2e,0.064090817784,508
+co2e,co2e.cooking,Cooking,code_min,Code Min,Cooking,tonsCO2e,0.113194366306,509
+co2e,co2e.cooking,Cooking,ph_assemblies,PH Assemblies,Cooking,tonsCO2e,0.113194366306,509
+co2e,co2e.cooking,Cooking,airtightness_erv,Airtightness + ERV,Cooking,tonsCO2e,0.113194366306,509
+co2e,co2e.cooking,Cooking,ph_windows,PH Windows,Cooking,tonsCO2e,0.113194366306,509
+co2e,co2e.cooking,Cooking,smartrock_walls,Smartrock Walls,Cooking,tonsCO2e,0.113194366306,509
+co2e,co2e.phi_lighting,PHI Lighting,code_min,Code Min,PHI Lighting,tonsCO2e,0.0547679621934,510
+co2e,co2e.phi_lighting,PHI Lighting,ph_assemblies,PH Assemblies,PHI Lighting,tonsCO2e,0.0547679621934,510
+co2e,co2e.phi_lighting,PHI Lighting,airtightness_erv,Airtightness + ERV,PHI Lighting,tonsCO2e,0.0547679621934,510
+co2e,co2e.phi_lighting,PHI Lighting,ph_windows,PH Windows,PHI Lighting,tonsCO2e,0.0547679621934,510
+co2e,co2e.phi_lighting,PHI Lighting,smartrock_walls,Smartrock Walls,PHI Lighting,tonsCO2e,0.0547679621934,510
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,code_min,Code Min,PHI Consumer Elec.,tonsCO2e,0.170583341689,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,ph_assemblies,PH Assemblies,PHI Consumer Elec.,tonsCO2e,0.170583341689,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,airtightness_erv,Airtightness + ERV,PHI Consumer Elec.,tonsCO2e,0.170583341689,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,ph_windows,PH Windows,PHI Consumer Elec.,tonsCO2e,0.170583341689,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,smartrock_walls,Smartrock Walls,PHI Consumer Elec.,tonsCO2e,0.170583341689,511
+co2e,co2e.phi_small_appliances,PHI Small Appliances,code_min,Code Min,PHI Small Appliances,tonsCO2e,0.0185395850185,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,ph_assemblies,PH Assemblies,PHI Small Appliances,tonsCO2e,0.0185395850185,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,airtightness_erv,Airtightness + ERV,PHI Small Appliances,tonsCO2e,0.0185395850185,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,ph_windows,PH Windows,PHI Small Appliances,tonsCO2e,0.0185395850185,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,smartrock_walls,Smartrock Walls,PHI Small Appliances,tonsCO2e,0.0185395850185,512
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,code_min,Code Min,Phius Int. Lighting,tonsCO2e,0,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,ph_assemblies,PH Assemblies,Phius Int. Lighting,tonsCO2e,0,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,airtightness_erv,Airtightness + ERV,Phius Int. Lighting,tonsCO2e,0,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,ph_windows,PH Windows,Phius Int. Lighting,tonsCO2e,0,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,smartrock_walls,Smartrock Walls,Phius Int. Lighting,tonsCO2e,0,513
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,code_min,Code Min,Phius Ext. Lighting,tonsCO2e,0,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,ph_assemblies,PH Assemblies,Phius Ext. Lighting,tonsCO2e,0,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,airtightness_erv,Airtightness + ERV,Phius Ext. Lighting,tonsCO2e,0,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,ph_windows,PH Windows,Phius Ext. Lighting,tonsCO2e,0,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,smartrock_walls,Smartrock Walls,Phius Ext. Lighting,tonsCO2e,0,514
+co2e,co2e.phius_mel,Phius MEL,code_min,Code Min,Phius MEL,tonsCO2e,0,515
+co2e,co2e.phius_mel,Phius MEL,ph_assemblies,PH Assemblies,Phius MEL,tonsCO2e,0,515
+co2e,co2e.phius_mel,Phius MEL,airtightness_erv,Airtightness + ERV,Phius MEL,tonsCO2e,0,515
+co2e,co2e.phius_mel,Phius MEL,ph_windows,PH Windows,Phius MEL,tonsCO2e,0,515
+co2e,co2e.phius_mel,Phius MEL,smartrock_walls,Smartrock Walls,Phius MEL,tonsCO2e,0,515
+co2e,co2e.aux_elec,Aux Elec,code_min,Code Min,Aux Elec,tonsCO2e,0,516
+co2e,co2e.aux_elec,Aux Elec,ph_assemblies,PH Assemblies,Aux Elec,tonsCO2e,0,516
+co2e,co2e.aux_elec,Aux Elec,airtightness_erv,Airtightness + ERV,Aux Elec,tonsCO2e,0,516
+co2e,co2e.aux_elec,Aux Elec,ph_windows,PH Windows,Aux Elec,tonsCO2e,0,516
+co2e,co2e.aux_elec,Aux Elec,smartrock_walls,Smartrock Walls,Aux Elec,tonsCO2e,0,516
+co2e,co2e.ipcc_limit,IPCC Limit,code_min,Code Min,IPCC Limit,tonsCO2e,3.14587662063,517
+co2e,co2e.ipcc_limit,IPCC Limit,ph_assemblies,PH Assemblies,IPCC Limit,tonsCO2e,3.14587662063,517
+co2e,co2e.ipcc_limit,IPCC Limit,airtightness_erv,Airtightness + ERV,IPCC Limit,tonsCO2e,3.14587662063,517
+co2e,co2e.ipcc_limit,IPCC Limit,ph_windows,PH Windows,IPCC Limit,tonsCO2e,3.14587662063,517
+co2e,co2e.ipcc_limit,IPCC Limit,smartrock_walls,Smartrock Walls,IPCC Limit,tonsCO2e,3.14587662063,517
+primary_energy_renewable,primary_energy_renewable.heating,Heating,code_min,Code Min,Heating,kWh,10757.189618,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,ph_assemblies,PH Assemblies,Heating,kWh,9664.09960967,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,airtightness_erv,Airtightness + ERV,Heating,kWh,7324.26008376,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,ph_windows,PH Windows,Heating,kWh,5205.62449544,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,smartrock_walls,Smartrock Walls,Heating,kWh,4838.43461477,520
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,code_min,Code Min,Cooling,kWh,4742.80399445,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,ph_assemblies,PH Assemblies,Cooling,kWh,4677.55888464,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,airtightness_erv,Airtightness + ERV,Cooling,kWh,3644.07251735,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,ph_windows,PH Windows,Cooling,kWh,3373.77233525,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,smartrock_walls,Smartrock Walls,Cooling,kWh,3338.83323412,521
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,code_min,Code Min,DHW,kWh,10043.1253048,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,ph_assemblies,PH Assemblies,DHW,kWh,10047.2922405,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,airtightness_erv,Airtightness + ERV,DHW,kWh,10058.0335437,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,ph_windows,PH Windows,DHW,kWh,10084.8929749,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,smartrock_walls,Smartrock Walls,DHW,kWh,10092.7630153,522
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,code_min,Code Min,Dishwashing,kWh,233.08000495,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,ph_assemblies,PH Assemblies,Dishwashing,kWh,233.08000495,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,airtightness_erv,Airtightness + ERV,Dishwashing,kWh,233.08000495,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,ph_windows,PH Windows,Dishwashing,kWh,233.08000495,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,smartrock_walls,Smartrock Walls,Dishwashing,kWh,233.08000495,523
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,code_min,Code Min,Clothes Washing,kWh,177.413032347,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,ph_assemblies,PH Assemblies,Clothes Washing,kWh,177.413032347,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,airtightness_erv,Airtightness + ERV,Clothes Washing,kWh,177.413032347,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,ph_windows,PH Windows,Clothes Washing,kWh,177.413032347,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,smartrock_walls,Smartrock Walls,Clothes Washing,kWh,177.413032347,524
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,code_min,Code Min,Clothes Drying,kWh,358.93865347,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,ph_assemblies,PH Assemblies,Clothes Drying,kWh,358.93865347,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,airtightness_erv,Airtightness + ERV,Clothes Drying,kWh,358.93865347,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,ph_windows,PH Windows,Clothes Drying,kWh,358.93865347,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,smartrock_walls,Smartrock Walls,Clothes Drying,kWh,358.93865347,525
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,code_min,Code Min,Refrigerator,kWh,267.18,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,ph_assemblies,PH Assemblies,Refrigerator,kWh,267.18,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,airtightness_erv,Airtightness + ERV,Refrigerator,kWh,267.18,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,ph_windows,PH Windows,Refrigerator,kWh,267.18,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,smartrock_walls,Smartrock Walls,Refrigerator,kWh,267.18,526
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,code_min,Code Min,Cooking,kWh,471.881493095,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,ph_assemblies,PH Assemblies,Cooking,kWh,471.881493095,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,airtightness_erv,Airtightness + ERV,Cooking,kWh,471.881493095,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,ph_windows,PH Windows,Cooking,kWh,471.881493095,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,smartrock_walls,Smartrock Walls,Cooking,kWh,471.881493095,527
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,code_min,Code Min,PHI Lighting,kWh,228.315141619,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,ph_assemblies,PH Assemblies,PHI Lighting,kWh,228.315141619,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,airtightness_erv,Airtightness + ERV,PHI Lighting,kWh,228.315141619,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,ph_windows,PH Windows,PHI Lighting,kWh,228.315141619,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,smartrock_walls,Smartrock Walls,PHI Lighting,kWh,228.315141619,528
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,code_min,Code Min,PHI Consumer Elec.,kWh,711.123040838,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,ph_assemblies,PH Assemblies,PHI Consumer Elec.,kWh,711.123040838,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,airtightness_erv,Airtightness + ERV,PHI Consumer Elec.,kWh,711.123040838,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,ph_windows,PH Windows,PHI Consumer Elec.,kWh,711.123040838,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,smartrock_walls,Smartrock Walls,PHI Consumer Elec.,kWh,711.123040838,529
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,code_min,Code Min,PHI Small Appliances,kWh,77.2873009972,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,ph_assemblies,PH Assemblies,PHI Small Appliances,kWh,77.2873009972,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,airtightness_erv,Airtightness + ERV,PHI Small Appliances,kWh,77.2873009972,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,ph_windows,PH Windows,PHI Small Appliances,kWh,77.2873009972,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,smartrock_walls,Smartrock Walls,PHI Small Appliances,kWh,77.2873009972,530
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,code_min,Code Min,Phius Int. Lighting,kWh,0,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,ph_assemblies,PH Assemblies,Phius Int. Lighting,kWh,0,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,airtightness_erv,Airtightness + ERV,Phius Int. Lighting,kWh,0,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,ph_windows,PH Windows,Phius Int. Lighting,kWh,0,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,smartrock_walls,Smartrock Walls,Phius Int. Lighting,kWh,0,531
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,code_min,Code Min,Phius Ext. Lighting,kWh,0,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,ph_assemblies,PH Assemblies,Phius Ext. Lighting,kWh,0,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,airtightness_erv,Airtightness + ERV,Phius Ext. Lighting,kWh,0,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,ph_windows,PH Windows,Phius Ext. Lighting,kWh,0,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,smartrock_walls,Smartrock Walls,Phius Ext. Lighting,kWh,0,532
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,code_min,Code Min,Phius MEL,kWh,0,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,ph_assemblies,PH Assemblies,Phius MEL,kWh,0,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,airtightness_erv,Airtightness + ERV,Phius MEL,kWh,0,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,ph_windows,PH Windows,Phius MEL,kWh,0,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,smartrock_walls,Smartrock Walls,Phius MEL,kWh,0,533
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,code_min,Code Min,Aux Elec,kWh,0,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,ph_assemblies,PH Assemblies,Aux Elec,kWh,0,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,airtightness_erv,Airtightness + ERV,Aux Elec,kWh,0,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,ph_windows,PH Windows,Aux Elec,kWh,0,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,smartrock_walls,Smartrock Walls,Aux Elec,kWh,0,534
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,code_min,Code Min,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,ph_assemblies,PH Assemblies,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,airtightness_erv,Airtightness + ERV,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,ph_windows,PH Windows,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,smartrock_walls,Smartrock Walls,Solar PV,kWh,0,535
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),code_min,Code Min,Envelope Air Leakage Rate (q50),cfm/ft2,0.153271879099,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),code_min,Code Min,Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,code_min,Code Min,Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,code_min,Code Min,Heat Demand,kWh/yr,19680.0198515,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,code_min,Code Min,Cooling Demand,kWh/yr,2801.00701102,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,code_min,Code Min,Total Primary Energy,kWh/yr,38450.6848786,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,code_min,Code Min,Total Site Energy,kWh/yr,18013.2702998,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),ph_assemblies,PH Assemblies,Envelope Air Leakage Rate (q50),cfm/ft2,0.153271879099,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),ph_assemblies,PH Assemblies,Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,ph_assemblies,PH Assemblies,Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,ph_assemblies,PH Assemblies,Heat Demand,kWh/yr,17359.4028678,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,ph_assemblies,PH Assemblies,Cooling Demand,kWh/yr,2824.50025779,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,ph_assemblies,PH Assemblies,Total Primary Energy,kWh/yr,36461.4424741,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,ph_assemblies,PH Assemblies,Total Site Energy,kWh/yr,17249.5507823,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),airtightness_erv,Airtightness + ERV,Envelope Air Leakage Rate (q50),cfm/ft2,0.0510906263665,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),airtightness_erv,Airtightness + ERV,Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,airtightness_erv,Airtightness + ERV,Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,airtightness_erv,Airtightness + ERV,Heat Demand,kWh/yr,13571.9325628,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,airtightness_erv,Airtightness + ERV,Cooling Demand,kWh/yr,2782.52911641,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,airtightness_erv,Airtightness + ERV,Total Primary Energy,kWh/yr,30826.8531458,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,airtightness_erv,Airtightness + ERV,Total Site Energy,kWh/yr,15085.9421297,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),ph_windows,PH Windows,Envelope Air Leakage Rate (q50),cfm/ft2,0.0510906263665,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),ph_windows,PH Windows,Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,ph_windows,PH Windows,Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,ph_windows,PH Windows,Heat Demand,kWh/yr,9177.41560786,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,ph_windows,PH Windows,Cooling Demand,kWh/yr,2860.95738401,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,ph_windows,PH Windows,Total Primary Energy,kWh/yr,26747.6089831,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,ph_windows,PH Windows,Total Site Energy,kWh/yr,13525.8568246,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),smartrock_walls,Smartrock Walls,Envelope Air Leakage Rate (q50),cfm/ft2,0.0510906263665,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),smartrock_walls,Smartrock Walls,Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,smartrock_walls,Smartrock Walls,Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,smartrock_walls,Smartrock Walls,Heat Demand,kWh/yr,8531.04554758,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,smartrock_walls,Smartrock Walls,Cooling Demand,kWh/yr,2881.84509753,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,smartrock_walls,Smartrock Walls,Total Primary Energy,kWh/yr,26063.6574471,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,smartrock_walls,Smartrock Walls,Total Site Energy,kWh/yr,13265.3930604,

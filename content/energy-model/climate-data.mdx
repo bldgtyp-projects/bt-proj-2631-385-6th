@@ -1,17 +1,9 @@
 ---
 kicker: "06"
 title: "Climate Data"
-dek: "Document the climate file and monthly conditions driving the model."
+dek: "The NYC climate dataset and seasonal conditions driving the energy model."
 ---
 
-For all the modeled cases shown in the following sections, climate data from the nearest weather station was used.
+All energy calculations use the PHI-approved New York weather dataset (**<Var k="narrative.climate.weather_station_name" />**, PHI **Climate Zone 4: Warm-temperate**), adjusted from the weather station's 40 m altitude to the site's elevation of 65 ft (19.8 m).
 
-<VarLink hrefKey="narrative.climate.weather_station_url" target="_blank" rel="noopener noreferrer">
-    - <Var k="narrative.climate.weather_station_name" />
-</VarLink>
-
-The data from this climate set is illustrated here for reference purposes. It should be noted that 
-for the Passive House energy models, monthly average climate data are used and therefore may 
-appear different from the more typical ASHRAE hourly data shown in some other US Energy Modeling 
-programs. The monthly data is all derived from the same sources (local weather stations) as the 
-typical ASHRAE data however.
+Unlike hourly US energy models that rely on ASHRAE weather files, PHPP uses monthly average temperatures, humidity, and solar radiation paired with extreme design days for sizing heating and cooling loads, checking winter window comfort (<Var k="narrative.climate.ashrae_winter_design_temp_F" />°F / <Var k="narrative.climate.ashrae_winter_design_temp_C" />°C), and setting location-specific Renewable Primary Energy (PER) factors. Both datasets draw from the same local weather-station records, so the seasonal patterns shown below reflect Brooklyn's actual climate.

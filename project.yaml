@@ -2,25 +2,25 @@ schema_version: 0.2.0
 slug: project-2631
 project_title: Brooklyn Row House
 client_name: Ingui Architecture
-building_name: 385 6th Avenue
+building_name: Brooklyn Row House
 phase: Design Analysis
-report_date: '2026-12-11'
+report_date: '2026-12-17'
 prepared_by: bldgtyp, llc
 contact_email: ed@bldgtyp.com
-target_standard: TBD
-certification_program: TBD
-certification_path: TBD
-recommended_variant_id: null
+target_standard: PHI EnerPHit
+certification_program: PHI
+certification_path: EnerPHit Component Method
+recommended_variant_id: ph_windows
 building:
-  address: TBD
-  city: TBD
-  state: TBD
-  climate_zone: TBD
-  building_type: TBD
-  total_num_occupants: null
+  address: Brooklyn, NY
+  city: Brooklyn
+  state: NY
+  climate_zone: 4A
+  building_type: Residential (single-family row house, retrofit)
+  total_num_occupants: 3.1
 source_files:
   phpp_path: ../07_PHPP/2631 385 6th Ave.xlsx
-  cad_files_received_date: null
+  cad_files_received_date: December 8, 2026
   data_dir: data
   assets_dir: public/assets
 publishing:
@@ -29,20 +29,25 @@ publishing:
   access:
     mode: public
     allowed_emails: []
-certification_pathways: null
+certification_pathways:
+  show:
+    - enerphit-component
+    - phi-classic
+    - phi-leb
+  recommended: enerphit-component
 narrative:
   certification:
-    target: null
-    ph_ach_limit: null
+    target: PHI EnerPHit (Component Method)
+    ph_ach_limit: '1.0'
     phi_lcd_limit: null
-    phi_cd_limit: null
-    phi_leb_cd_limit: null
+    phi_cd_limit: '17'
+    phi_leb_cd_limit: '32'
     enph_hd_limit: null
-    enph_per_limit: null
-    enph_bg_limit: null
-    enph_ag_ext_limit: null
-    enph_ag_int_limit: null
-    enph_uw_limit: null
+    enph_per_limit: '94'
+    enph_bg_limit: '24.6'
+    enph_ag_ext_limit: '0.30'
+    enph_ag_int_limit: '0.50'
+    enph_uw_limit: '1.05'
     phius_hd_limit: null
     phius_cd_limit: null
     phius_hl_limit: null
@@ -50,38 +55,41 @@ narrative:
     phius_nse_limit: null
     phius_cfm50_limit: null
   climate:
-    weather_station_name: null
+    weather_station_name: New York, NY (US0055c, altitude corrected)
     weather_station_url: null
-    state_name: null
-    state_name_abbreviation: null
-    ashrae_location_name: null
+    state_name: New York
+    state_name_abbreviation: NY
+    ashrae_location_name: New York, NY
     ashrae_design_temps: null
-    ashrae_winter_design_temp_F: null
-    ashrae_winter_design_temp_C: null
+    ashrae_winter_design_temp_F: '10.6'
+    ashrae_winter_design_temp_C: '-11.9'
   energy_code:
-    name: null
-    zone: null
+    name: 2025 NYC Energy Conservation Code
+    zone: Climate Zone 4A
     link: null
     code_base_url: null
     code_airtightness_url: null
     u_val_link: null
     ach_link: null
-    ach_limit: null
+    ach_limit: '3.0'
     window_min_u_value: null
   co2:
-    subregion_name: null
-    epa_subgrid_name: null
+    subregion_name: NYC/Westchester
+    epa_subgrid_name: NYCW (NPCC NYC/Westchester)
     occupancy: null
-    target_tons: null
+    target_tons: '3.1'
     taget_co2_per_person: null
   windows:
     ph_window_u_value: null
     ph_window_r_value: null
-    comfort_target_r_value: null
-    comfort_target_u_value: null
+    comfort_target_r_value: '6.0'
+    comfort_target_u_value: '0.167'
   mechanical:
     erv:
-      manufacturer_name: null
-      type_name: null
+      manufacturer_name: Zehnder America
+      type_name: ComfoAir Q600
       link: null
   user_defined: {}
+custom_pages:
+  - slug: resilience
+    label: Resilience

@@ -2,29 +2,47 @@
 kicker: "04"
 section_id: "ventilation-system-passive-house-requirements"
 title: "Ventilation System Passive House Requirements"
-dek: "List the ventilation details that affect certification and commissioning."
+dek: "PHI EnerPHit ventilation performance requirements and US code/best-practice guidelines."
 ---
 
-In addition to the modeled performance thresholds, in order to certify a building as a Passive House building, projects
-would have to comply with the following design requirements. Whether the project achieves full Passive House
-certification or not, the following design guidelines are recommended for all projects:
+Even though formal PHI certification is not being pursued, this project holds to the full ventilation design and
+commissioning requirements of the **PHI EnerPHit Component Method** alongside local US code and best-practice
+guidelines:
 
-- Total measured fresh-air ventilation supply and exhaust airflows are within 10% of each other. Use the higher number
-  as the basis of the percentage difference.
-- All ventilation air inlets are located at least 10 ft. stretched-string distance from known contamination sources.
-- All ventilation air inlets are located at least 5 ft. from ventilation exhaust outlets; 10 ft. is recommended.
-- Ventilation air comes directly from outdoors, not from adjacent dwelling units, common spaces, garages, crawlspaces,
-  or attics.
-- Outside air passes through a minimum MERV 13 filter prior to distribution, the filter is changed at the end of
-  construction, and the building is ventilated prior to occupancy.
-- The outside-air filter is located to facilitate regular service by the occupant and/or building superintendent.
-- An air-sealed Class 1 vapor retarder shall be installed over all air-permeable insulation, such as fiberglass duct
-  wrap, on ventilation ducts connected to outside.
-- Fresh-air outside-air supply to bedrooms is required in all dwelling units.
-- Measured bathroom exhaust rates meet one of the following: at least 20 cfm continuous or 50 cfm intermittent.
-- Measured kitchen exhaust rates meet one of the following: at least 25 cfm continuous, 100 cfm intermittent for range
-  hoods, or 5 ACH based on kitchen volume.
-- If kitchen exhaust is connected to an ERV/HRV, the register is at least 6 ft. from the cooktop, a MERV 3 or washable
-  mesh filter is provided for trapping grease, and a recirculation hood is provided over the range.
-- Total supply and exhaust are within 10% of each other.
-- Net pressure across the envelope is no greater than +/-5 Pa.
+#### PHI EnerPHit Ventilation Requirements
+- **Effective heat recovery:** Whole-system effective heat recovery efficiency **≥ 75%** (Warm-temperate climate),
+  accounting for heat losses from cold-air ducts between the thermal envelope and the ERV unit.
+- **Ventilate all conditioned rooms:** Every room inside the thermal envelope—including infrequently occupied spaces,
+  hallways, stairwells, and the bulkhead—must be ventilated directly or via transfer air (door undercuts or transfer
+  grilles sized for the flow).
+- **Minimum airflow rates:** Average residential fresh-air supply must be at least **12 cfm (20 m³/h) per person** AND
+  at least **0.30 ACH** referenced to TFA × 2.5 m (109 cfm / 185 m³/h here). Where airflow is sensor-controlled
+  (including humidity-based control required for ERVs with > 60% moisture recovery), the modelled average must be at
+  least max(23 m³/h per person, 0.30 ACH).
+- **User controllability:** Occupants must have permanent, individual control over ventilation speed (not boost-only;
+  standard, +30%, and −30% settings recommended), unless controlled by humidity/CO₂ sensors.
+- **Winter humidity protection:** If PHPP predicts indoor relative humidity below 30% in any winter month, moisture
+  recovery (provided here by the ERV) or other countermeasures are required.
+- **Draught-free supply:** In supply rooms operating below 2 ACH, air diffusers must not discharge directly into the
+  occupied zone (e.g., direct supply along the ceiling or wall).
+- **Noise protection:** Mechanical ventilation sound pressure levels must not exceed **25 dB(A)** in supply rooms
+  (bedrooms, living spaces) and **30 dB(A)** in extract rooms (bathrooms, kitchen). Ventilation units with sound power
+  above **35 dB(A)** require additional sound insulation/encasing. The same 25/30 dB(A) room noise limits also apply to
+  recirculating heating, cooling, and DHW equipment (mini-splits, fan coils, heat-pump water heaters) at 1 m.
+- **Commissioning & flow balance:** Total outdoor-air supply and exhaust airflows must be balanced within **10%** (using
+  the higher flow as the basis). Provide a signed commissioning report documenting adjusted flows at every supply and
+  extract valve using a permitted measuring device, and verify that commissioned standard flows match the energy model.
+- **Cold-air ducts:** Outdoor-air intake and exhaust ducts between the exterior envelope and the ERV must be insulated
+  with vapor-tight insulation and kept as short as practical.
+
+#### Local Code & Best-Practice Guidelines (NYC Mechanical Code / ASHRAE 62.2)
+- Locate outdoor-air inlets at least 10 ft. from known contamination sources and at least 5 ft. from exhaust outlets
+  (10 ft. recommended).
+- Draw outdoor air directly from outdoors—never from adjacent buildings, garages, crawlspaces, or unconditioned spaces.
+- Filter outdoor air through a minimum **MERV 13** (ISO ePM1) filter located for easy homeowner access; replace filters
+  at the end of construction and flush the house prior to occupancy.
+- Where local code exhaust minimums exceed PHI room defaults, the stricter rate governs: bathrooms typically require at
+  least **20 cfm continuous** (or 50 cfm intermittent), and kitchens at least **25 cfm continuous** (or 100 cfm
+  intermittent / 5 ACH).
+- If continuous kitchen extract connects to the ERV, keep the register at least 6 ft. from the cooktop, include a
+  washable grease filter (MERV 3 or mesh), and pair it with a recirculating range hood over the cooktop.

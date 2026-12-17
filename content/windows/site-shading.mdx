@@ -1,7 +1,7 @@
 ---
 kicker: "02"
 title: "Site Shading"
-dek: "Document site context and fixed shading conditions that affect window solar exposure."
+dek: "How building orientation and neighboring row houses shape sunlight on each facade."
 sun_path_plan_image: "/assets/windows/site-shading/sun-path-plan.optimized.png"
 sun_path_plan_image_full: "/assets/windows/site-shading/sun-path-plan.full.png"
 sun_path_plan_alt: "Plan-view sun-path diagram showing site obstructions and solar orientation."
@@ -12,14 +12,11 @@ sun_path_iso_alt: "Axonometric sun-path diagram showing surrounding shading obst
 sun_path_iso_caption: "Axonometric sun-path and site-shading context."
 ---
 
-The energy balance of the windows is critical on any high-performance building project. The goal for this climate should
-be to take some advantage of wintertime solar gains in order to reduce overall heating energy need, while being
-extremely cautious about the potential for overheating and increasing cooling energy need. This can be particularly
-challenging with highly glazed rooms or space which feature large amounts of south or west facing glass.
+In New York's four-season climate, windows walk a fine line: we want free winter sunshine to cut heating demand without letting summer sun overheat the rooms. Because neighboring townhouses, trees, and the building's own rear extension block a lot of sky, we modeled the full surrounding context (using satellite imagery, [OpenStreetMap](https://www.openstreetmap.org/), and [CadMapper](https://cadmapper.com/)) before calculating solar gains:
 
-All radiation values presented consider the local shading context. Where relevant, this context is created using
-satellite images from google maps and plot lines from [OpenStreet
-Map](https://www.openstreetmap.org/#map=5/38.01/-95.84) and
-[CadMapper](https://cadmapper.com/pro/login/?next=/pro/home). The site shading and orientation includes the following:
+
+- **Orientation:** The building is rotated roughly 30° off the cardinal directions.
+- **Surroundings:** The neighboring buildings and the building's own massing (rear extension and roof bulkhead) are
+  included in the radiation model.
 
 Orientation / Sun-Path Diagrams:

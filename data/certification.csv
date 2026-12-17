@@ -1,0 +1,86 @@
+metric,role,variant_id,units,value,source_field_id,source_label,excel_row
+heat_demand,result,code_min,kWh,19680.0198515,certification_results.heat_demand,Heat Demand,459
+heat_demand,limit,code_min,kWh,0,certification_limits.heat_demand_limit,Heat Demand Limit,363
+sensible_cooling_demand,result,code_min,kWh,2234.02639854,certification_results.sensible_cooling_demand,Sensible Cooling Demand,460
+sensible_cooling_demand,limit,code_min,kWh,3704.15844947,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,364
+latent_cooling_demand,result,code_min,kWh,566.980612477,certification_results.latent_cooling_demand,Latent Cooling Demand,461
+latent_cooling_demand,limit,code_min,kWh,0,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,365
+total_cooling_demand,result,code_min,kWh,2801.00701102,certification_results.total_cooling_demand,Total Cooling Demand,462
+total_cooling_demand,limit,code_min,kWh,0,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+peak_heat_load,result,code_min,W,12704.6099457,certification_results.peak_heat_load,Peak Heat Load,463
+peak_heat_load,limit,code_min,W,0,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,367
+peak_cooling_load,result,code_min,W,4400.64753941,certification_results.peak_cooling_load,Peak Cooling Load,464
+peak_cooling_load,limit,code_min,W,2181.2197113,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,368
+pe_demand,result,code_min,kWh,38450.6848785,certification_results.pe_demand,PE Demand,465
+pe_demand,limit,code_min,kWh,0,certification_limits.pe_limit,PE Limit,369
+per_demand,result,code_min,kWh,25149.9097152,certification_results.per_demand,PER Demand,466
+per_demand,limit,code_min,kWh,39017.1356677,certification_limits.per_limit,PER Limit,370
+phius_net_source_energy,limit,code_min,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+heat_demand,result,ph_assemblies,kWh,17359.4028678,certification_results.heat_demand,Heat Demand,459
+heat_demand,limit,ph_assemblies,kWh,0,certification_limits.heat_demand_limit,Heat Demand Limit,363
+sensible_cooling_demand,result,ph_assemblies,kWh,2257.51964531,certification_results.sensible_cooling_demand,Sensible Cooling Demand,460
+sensible_cooling_demand,limit,ph_assemblies,kWh,3704.15844947,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,364
+latent_cooling_demand,result,ph_assemblies,kWh,566.980612477,certification_results.latent_cooling_demand,Latent Cooling Demand,461
+latent_cooling_demand,limit,ph_assemblies,kWh,0,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,365
+total_cooling_demand,result,ph_assemblies,kWh,2824.50025779,certification_results.total_cooling_demand,Total Cooling Demand,462
+total_cooling_demand,limit,ph_assemblies,kWh,0,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+peak_heat_load,result,ph_assemblies,W,11862.1818945,certification_results.peak_heat_load,Peak Heat Load,463
+peak_heat_load,limit,ph_assemblies,W,0,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,367
+peak_cooling_load,result,ph_assemblies,W,4291.15697282,certification_results.peak_cooling_load,Peak Cooling Load,464
+peak_cooling_load,limit,ph_assemblies,W,2181.2197113,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,368
+pe_demand,result,ph_assemblies,kWh,36461.442474,certification_results.pe_demand,PE Demand,465
+pe_demand,limit,ph_assemblies,kWh,0,certification_limits.pe_limit,PE Limit,369
+per_demand,result,ph_assemblies,kWh,23995.7415328,certification_results.per_demand,PER Demand,466
+per_demand,limit,ph_assemblies,kWh,35312.9772182,certification_limits.per_limit,PER Limit,370
+phius_net_source_energy,limit,ph_assemblies,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+heat_demand,result,airtightness_erv,kWh,13571.9325628,certification_results.heat_demand,Heat Demand,459
+heat_demand,limit,airtightness_erv,kWh,0,certification_limits.heat_demand_limit,Heat Demand Limit,363
+sensible_cooling_demand,result,airtightness_erv,kWh,2316.27651344,certification_results.sensible_cooling_demand,Sensible Cooling Demand,460
+sensible_cooling_demand,limit,airtightness_erv,kWh,3704.15844947,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,364
+latent_cooling_demand,result,airtightness_erv,kWh,466.252602968,certification_results.latent_cooling_demand,Latent Cooling Demand,461
+latent_cooling_demand,limit,airtightness_erv,kWh,0,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,365
+total_cooling_demand,result,airtightness_erv,kWh,2782.52911641,certification_results.total_cooling_demand,Total Cooling Demand,462
+total_cooling_demand,limit,airtightness_erv,kWh,0,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+peak_heat_load,result,airtightness_erv,W,8875.64347657,certification_results.peak_heat_load,Peak Heat Load,463
+peak_heat_load,limit,airtightness_erv,W,0,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,367
+peak_cooling_load,result,airtightness_erv,W,3979.21037444,certification_results.peak_cooling_load,Peak Cooling Load,464
+peak_cooling_load,limit,airtightness_erv,W,2181.2197113,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,368
+pe_demand,result,airtightness_erv,kWh,30826.8531458,certification_results.pe_demand,PE Demand,465
+pe_demand,limit,airtightness_erv,kWh,0,certification_limits.pe_limit,PE Limit,369
+per_demand,result,airtightness_erv,kWh,20633.1569428,certification_results.per_demand,PER Demand,466
+per_demand,limit,airtightness_erv,kWh,29633.2675957,certification_limits.per_limit,PER Limit,370
+phius_net_source_energy,limit,airtightness_erv,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+heat_demand,result,ph_windows,kWh,9177.41560786,certification_results.heat_demand,Heat Demand,459
+heat_demand,limit,ph_windows,kWh,0,certification_limits.heat_demand_limit,Heat Demand Limit,363
+sensible_cooling_demand,result,ph_windows,kWh,2394.70478105,certification_results.sensible_cooling_demand,Sensible Cooling Demand,460
+sensible_cooling_demand,limit,ph_windows,kWh,3704.15844947,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,364
+latent_cooling_demand,result,ph_windows,kWh,466.252602968,certification_results.latent_cooling_demand,Latent Cooling Demand,461
+latent_cooling_demand,limit,ph_windows,kWh,0,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,365
+total_cooling_demand,result,ph_windows,kWh,2860.95738401,certification_results.total_cooling_demand,Total Cooling Demand,462
+total_cooling_demand,limit,ph_windows,kWh,0,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+peak_heat_load,result,ph_windows,W,6904.92774858,certification_results.peak_heat_load,Peak Heat Load,463
+peak_heat_load,limit,ph_windows,W,0,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,367
+peak_cooling_load,result,ph_windows,W,3567.34824065,certification_results.peak_cooling_load,Peak Cooling Load,464
+peak_cooling_load,limit,ph_windows,W,2181.2197113,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,368
+pe_demand,result,ph_windows,kWh,26747.608983,certification_results.pe_demand,PE Demand,465
+pe_demand,limit,ph_windows,kWh,0,certification_limits.pe_limit,PE Limit,369
+per_demand,result,ph_windows,kWh,18271.0806036,certification_results.per_demand,PER Demand,466
+per_demand,limit,ph_windows,kWh,23212.7262833,certification_limits.per_limit,PER Limit,370
+phius_net_source_energy,limit,ph_windows,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
+heat_demand,result,smartrock_walls,kWh,8531.04554758,certification_results.heat_demand,Heat Demand,459
+heat_demand,limit,smartrock_walls,kWh,0,certification_limits.heat_demand_limit,Heat Demand Limit,363
+sensible_cooling_demand,result,smartrock_walls,kWh,2415.59249456,certification_results.sensible_cooling_demand,Sensible Cooling Demand,460
+sensible_cooling_demand,limit,smartrock_walls,kWh,3704.15844947,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,364
+latent_cooling_demand,result,smartrock_walls,kWh,466.252602968,certification_results.latent_cooling_demand,Latent Cooling Demand,461
+latent_cooling_demand,limit,smartrock_walls,kWh,0,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,365
+total_cooling_demand,result,smartrock_walls,kWh,2881.84509753,certification_results.total_cooling_demand,Total Cooling Demand,462
+total_cooling_demand,limit,smartrock_walls,kWh,0,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+peak_heat_load,result,smartrock_walls,W,6625.65852425,certification_results.peak_heat_load,Peak Heat Load,463
+peak_heat_load,limit,smartrock_walls,W,0,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,367
+peak_cooling_load,result,smartrock_walls,W,3513.11966916,certification_results.peak_cooling_load,Peak Cooling Load,464
+peak_cooling_load,limit,smartrock_walls,W,2181.2197113,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,368
+pe_demand,result,smartrock_walls,kWh,26063.657447,certification_results.pe_demand,PE Demand,465
+pe_demand,limit,smartrock_walls,kWh,0,certification_limits.pe_limit,PE Limit,369
+per_demand,result,smartrock_walls,kWh,17876.8216622,certification_results.per_demand,PER Demand,466
+per_demand,limit,smartrock_walls,kWh,22224.9506968,certification_limits.per_limit,PER Limit,370
+phius_net_source_energy,limit,smartrock_walls,kWh,10774.6274257,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
